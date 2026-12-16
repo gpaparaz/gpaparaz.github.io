@@ -31,3 +31,14 @@ controls.addEventListener('keydown', event => {
   moveSlide(event.key === 'ArrowRight' ? 1 : -1);
 });
 controls.hidden = false;
+
+document.querySelectorAll('.diptych button').forEach(button => {
+  const flip = active => button.setAttribute('aria-pressed', String(active));
+  button.addEventListener('pointerenter', event => {
+    if (event.pointerType === 'mouse') flip(true);
+  });
+  button.addEventListener('pointerleave', event => {
+    if (event.pointerType === 'mouse') flip(false);
+  });
+  button.addEventListener('click', () => flip(button.getAttribute('aria-pressed') !== 'true'));
+});

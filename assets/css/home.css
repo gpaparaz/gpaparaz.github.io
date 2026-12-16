@@ -87,7 +87,8 @@ h1 em {display:block; font-weight:normal}
 .work h2 {margin-bottom:var(--row-space)}
 .beyond {padding-block:var(--space)}
 .beyond {grid-template-columns:1.15fr 1fr}
-.work article {grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(2rem,5vw,5rem); padding-block:var(--row-space); border-top:1px solid var(--line)}
+.work article {grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(2rem,5vw,5rem); padding-block:var(--row-space)}
+.work article + article {border-top:1px solid var(--line)}
 .work article p:last-child {margin-bottom:0}
 .poster {background:var(--wine); aspect-ratio:802/510; align-content:center; padding-left:10%; font-size:clamp(2rem,3.45vw,3.6rem)}
 article .label {color:#d5b9ab; font-size:.72rem}
@@ -95,8 +96,22 @@ h3 {font-size:clamp(2rem,1.35rem + 1.7vw,3.25rem); margin:.32em 0}
 h4 {margin:0; font-size:1.1rem; line-height:1.35}
 .beyond {border-top:1px solid var(--line)}
 .diptych {display:flex; align-items:start; gap:4%}
-.diptych img {width:48%}
-.diptych img+img {margin-top:15%}
+.diptych button {
+  width:48%; padding:0; border:0; background:none;
+  cursor:pointer; perspective:1000px;
+}
+.diptych button+button {margin-top:15%}
+.diptych span {display:block; position:relative; transform-style:preserve-3d}
+.diptych img {backface-visibility:hidden}
+.diptych img+img {
+  position:absolute; inset:0; height:100%; object-fit:cover;
+  transform:rotateY(180deg);
+}
+.diptych button:first-child img+img {object-position:77% center}
+.diptych button[aria-pressed="true"] span {transform:rotateY(180deg)}
+@media (prefers-reduced-motion:no-preference) {
+  .diptych span {transition:transform .65s ease-in-out}
+}
 footer {background:var(--wine); padding-top:var(--space)}
 footer h2 {max-width:19ch}
 footer .wrap p {color:var(--paper); margin-top:2rem}
