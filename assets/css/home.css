@@ -1,0 +1,94 @@
+﻿:root {
+  --ink:#080808;
+  --paper:#faf9f6;
+  --wine:#790000;
+  --line:#393634;
+  --serif: Georgia, "Times New Roman", serif;
+  --gutter:max(6vw, (100vw - 1300px)/2);
+  --space:clamp(4rem,8vw,9rem);
+}
+* {box-sizing:border-box}
+body {margin:0; background:var(--ink); color:var(--paper); font:1.0625rem/1.6 Arial,sans-serif}
+.wrap {margin-inline:var(--gutter)}
+img {display:block; width:100%; height:auto}
+a,button {color:inherit; text-decoration:none; font:inherit}
+a:hover {text-decoration:underline; text-underline-offset:.35em}
+:focus-visible {outline:3px solid white; outline-offset:4px; box-shadow:0 0 0 6px black}
+.skip {position:absolute; left:1rem; top:-8rem; background:black; padding:1rem; z-index:2}
+.skip:focus {top:1rem}
+header,nav,.brand,.actions,.photos,.end,.button,.label,.role {display:flex; align-items:center}
+header,.end {justify-content:space-between}
+header {min-height:88px; font-size:.95rem}
+.brand {gap:.75rem; font:bold 1.25rem Arial; letter-spacing:-.05em}
+.brand img {width:52px; filter:brightness(0) invert(1)}
+nav {gap:4vw}
+nav a,.end a {padding-block:.75rem}
+nav span {font-size:1.25em}
+h1,h2,h3,.statement,.poster {font:normal clamp(3rem,5.7vw,6rem)/1.04 var(--serif); letter-spacing:-.05em; margin:0}
+.hero {position:relative; isolation:isolate; display:grid; align-items:center; min-height:clamp(660px,82svh,940px); padding:5vw 0 7vw; background:black}
+picture,picture img,.hero::before {position:absolute; inset:0; height:100%; width:100%; object-fit:cover; z-index:-2}
+.hero::before {content:""; z-index:-1; background:linear-gradient(90deg,#030303fa, #050303c9 32%, transparent 83%),linear-gradient(0deg,#080808,transparent 36%)}
+.role,.label {font:bold .78rem/1.5 Arial; text-transform:uppercase; letter-spacing:.13em; margin:0; gap:1rem}
+.role::before,.intro .label::before {content:""; width:44px; height:3px; flex:none; background:#de5043}
+h1 {font-size:clamp(6rem,10vw,11rem); line-height:.86; margin:.24em 0; letter-spacing:-.065em}
+h1 em {display:block; font-weight:normal}
+.lead {font-size:clamp(1.25rem,1.7vw,1.75rem); line-height:1.35; letter-spacing:-.02em}
+.actions {gap:2rem; flex-wrap:wrap; margin-top:2rem}
+.button,.link {font-size:1rem; font-weight:bold}
+.button {background:var(--wine); padding:.85rem 1.5rem; gap:1.6rem}
+.button span {font:1.45rem Arial}
+.button:hover {background:#9e1515; text-decoration:none}
+.link {display:inline-block; padding:.55rem 0; border-bottom:1px solid}
+.link:hover {text-decoration:none; border-bottom-width:3px; padding-bottom:calc(.55rem - 2px)}
+.photos {position:absolute; right:var(--gutter); bottom:8%; gap:10px}
+.photos[hidden] {display:none}
+.photos span {font:.8rem Arial; letter-spacing:.16em; margin-right:12px; text-shadow:0 1px 3px black}
+button {border:1px solid #ffffff99; width:46px; height:46px; border-radius:50%; cursor:pointer; background:#0006; font-size:1.4rem}
+button:hover {background:var(--paper); color:black}
+.intro,.feature,.pair,.beyond {display:grid; gap:6vw; align-items:center}
+.intro {grid-template-columns:1fr 2fr; align-items:start; padding-block:var(--space); border-bottom:1px solid var(--line)}
+.intro .label {padding-top:.6rem}
+.statement {font-size:clamp(2rem,3.1vw,3.6rem); line-height:1.15; letter-spacing:-.035em; margin-bottom:2rem}
+.wrap p:not(.role,.statement,.lead,.label) {max-width:65ch; color:#d5d0ca}
+.work,.beyond {padding-block:var(--space)}
+.feature,.beyond {grid-template-columns:1.15fr 1fr}
+.feature {margin:4rem 0 5rem}
+.pair {grid-template-columns:1fr 1fr; align-items:start}
+.pair img,.poster {margin-bottom:2rem}
+.poster {background:var(--wine); aspect-ratio:802/510; align-content:center; padding-left:10%; font-size:min(4.5vw,4.6rem)}
+article .label {color:#d5b9ab; font-size:.72rem}
+h3 {font-size:clamp(2.6rem,4.4vw,5rem); margin:.32em 0}
+h4 {margin:0; font-size:1.18rem; line-height:1.35}
+.beyond {border-top:1px solid var(--line)}
+.diptych {display:flex; align-items:start; gap:4%}
+.diptych img {width:48%}
+.diptych img+img {margin-top:15%}
+footer {background:var(--wine); padding-top:var(--space)}
+footer h2 {max-width:19ch}
+footer .wrap p:not(.label) {color:var(--paper); margin-top:2rem}
+.end {margin-top:var(--space); padding:1rem 0; border-top:1px solid #ffffff75; font-size:.9rem}
+@media(max-width:950px){
+  .intro,.feature,.pair,.beyond {grid-template-columns:1fr}
+  .pair {gap:4rem}
+  .poster {font-size:9vw}
+  .feature {margin:3rem 0 4rem}
+  .hero::before {background:linear-gradient(90deg,#000e, #0006),linear-gradient(0deg,#080808,transparent 50%)}
+}
+@media(max-width:700px){
+  header {min-height:72px; font-size:.86rem}
+  .brand {font-size:0; gap:0}
+  .brand img {width:42px}
+  nav {gap:4.5vw}
+  .hero {min-height:clamp(590px,82svh,760px); padding:8rem 0 6rem}
+  .hero::before {background:linear-gradient(0deg,#080808 0%,#000b 55%,#0009 76%,#0002 100%)}
+  .role {font-size:.67rem; letter-spacing:.09em; gap:.55rem}
+  .role::before {width:20px}
+  h1 {font-size:18.4vw; margin:.36em 0; line-height:.94}
+  .lead {font-size:1.15rem}
+  .actions {gap:1.25rem}
+  .button,.link {font-size:.93rem}
+  .button {gap:.7rem; padding:.8rem 1rem}
+  .photos {bottom:1.25rem}
+  .intro {padding-top:3rem}
+  .end {font-size:.8rem}
+}
