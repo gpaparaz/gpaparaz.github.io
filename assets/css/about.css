@@ -14,13 +14,12 @@ main {
   padding-block:var(--space);
   border-top:1px solid var(--line);
 }
-.profile {align-items:start}
+.profile {grid-template-columns:1fr; gap:1.5rem}
 .profile h1 {font-size:clamp(2.7rem,4vw,3.55rem); margin:0}
 .opening {
   margin:0;
-  font:normal clamp(1.55rem,1rem + 1.2vw,2.4rem)/1.22 var(--serif);
-  letter-spacing:-.03em;
-  text-wrap:balance;
+  color:var(--muted);
+  text-wrap:pretty;
 }
 main p:not(.opening,.period,.position),dd {
   color:var(--muted);
