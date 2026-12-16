@@ -15,69 +15,75 @@
     <a class="brand" href="#inizio" aria-label="Giorgia Paparazzo, inizio"><img src="images/coffee-raven-b.png" alt="" width="58" height="58">gpaparaz</a>
     <nav aria-label="Principale">
       <a href="#progetti">Progetti</a>
-      <a href="#profilo">Chi sono</a>
-      <a href="#contatti">Contatti <span aria-hidden="true">↘</span></a>
+      <a href="aboutme.html">Chi sono</a>
+      <a href="#contatti">Contatti</a>
     </nav>
   </header>
   <main id="contenuto">
-    <section class="hero" aria-labelledby="nome">
+    <section class="hero" aria-labelledby="nome" aria-roledescription="carosello">
       <picture>
         <source media="(max-width: 600px)" srcset="images/home/bosco-small.webp">
         <img src="images/home/bosco.webp" width="1500" height="1000" alt="Fogliame rosso tra i tronchi di un bosco in autunno" fetchpriority="high">
       </picture>
+      <picture aria-hidden="true">
+        <img src="images/home/lago.webp" width="1600" height="1067" fetchpriority="low" alt="Montagne riflesse nelle acque di un lago alpino">
+      </picture>
+      <picture aria-hidden="true">
+        <img src="images/home/dolomiti.webp" width="1600" height="1200" fetchpriority="low" alt="Cime delle Dolomiti sopra un pendio innevato">
+      </picture>
       <div class="wrap">
         <p class="role">Full Stack Developer &amp; UX/UI Designer</p>
         <h1 id="nome">Giorgia <em>Paparazzo</em></h1>
-        <p class="lead">Tecnologia, esperienza utente<br> e pensiero di prodotto.</p>
-        <div class="actions">
-          <a class="button" href="#progetti">Scopri i progetti <span aria-hidden="true">↓</span></a>
-          <a class="link" href="#profilo">Chi sono</a>
+        <div class="stories" aria-live="polite" aria-atomic="true">
+          <p><strong lang="en">Software Engineering</strong> Trasformare la complessità in soluzioni affidabili.</p>
+          <p aria-hidden="true"><strong lang="en">User Experience</strong> Progettare esperienze a partire dalle persone.</p>
+          <p aria-hidden="true"><strong lang="en">Product Thinking</strong> Comprendere i problemi prima di definire le soluzioni.</p>
+        </div>
+        <div class="photos" role="group" aria-label="Dimensioni professionali" hidden>
+          <button type="button" aria-label="Slide precedente">←</button>
+          <button type="button" aria-label="Slide successiva">→</button>
         </div>
       </div>
-      <div class="photos" hidden>
-        <span aria-live="polite">01 / 03</span>
-        <button aria-label="Fotografia precedente">←</button>
-        <button aria-label="Fotografia successiva">→</button>
-      </div>
     </section>
-    <section class="wrap intro" id="profilo">
-      <h2 class="label">Chi sono</h2>
+    <div class="wrap intro">
+      <p class="statement">Con una formazione in Informatica e User Experience Design, affronto lo sviluppo software attraverso un approccio <em>multidisciplinare.</em></p>
       <div>
-        <p class="statement">Con una formazione in Informatica e User Experience Design, affronto lo sviluppo software attraverso un approccio <em>multidisciplinare.</em></p>
         <p>Il mio lavoro va oltre la scrittura del codice e comprende l’analisi dei requisiti funzionali, la progettazione dell’esperienza utente, la valutazione della fattibilità tecnica, la qualità del software e il miglioramento continuo del prodotto.</p>
         <p>Mi interessa comprendere problemi complessi, tradurli in soluzioni strutturate e contribuire alle decisioni che definiscono l’evoluzione dei prodotti digitali.</p>
       </div>
-    </section>
+    </div>
     <section class="wrap work" id="progetti">
       <h2>Progetti <em>selezionati</em></h2>
-      <article class="feature">
+      <article>
         <img loading="lazy" src="images/home/Epimetheus.webp" width="802" height="510" alt="Epimetheus su laptop con la pagina dei risultati">
         <div>
-          <p class="label">01 &nbsp; / &nbsp; Tesi magistrale · 2024</p>
+          <p class="label">Tesi magistrale · 2024</p>
           <h3>Epimetheus</h3>
           <h4>Affrontare la complessità</h4>
           <p>La mia tesi magistrale sulla reingegnerizzazione di una web application per il supporto alle decisioni mediche. Un progetto che intreccia coordinamento, progettazione dell’esperienza utente, architettura e sviluppo software.</p>
-          <a class="link" href="portfolio/epimetheus.html" aria-label="Leggi il case study di Epimetheus">Leggi il case study ↗</a>
+          <a class="link" href="portfolio/epimetheus.html" aria-label="Leggi il case study di Epimetheus">Leggi il case study</a>
         </div>
       </article>
-      <div class="pair">
-        <article>
-          <img loading="lazy" src="images/home/coffeehouse-landing.webp" width="802" height="510" alt="Prototipo mobile CoffeeHouse e illustrazione della tazza da asporto">
-          <p class="label">02 &nbsp; / &nbsp; Google UX Design Professional Certificate</p>
+      <article>
+        <img loading="lazy" src="images/home/coffeehouse-landing.webp" width="802" height="510" alt="Prototipo mobile CoffeeHouse e illustrazione della tazza da asporto">
+        <div>
+          <p class="label">Google UX Design Professional Certificate</p>
           <h3>CoffeeHouse</h3>
           <h4>Progettare a partire dalle persone</h4>
           <p>Un progetto formativo di UX Design che esplora come riunire l’acquisto di caffè e la prenotazione di bevande in un’esperienza digitale, attraverso ricerca, prototipazione e test di usabilità.</p>
-          <a class="link" href="portfolio/coffeehouse.html" aria-label="Leggi il case study di CoffeeHouse">Leggi il case study ↗</a>
-        </article>
-        <article>
-          <div class="poster">E se prendessi<br><em>ogni venerdì</em><br>di ferie?</div>
-          <p class="label">03 &nbsp; / &nbsp; Progetto personale · Android</p>
+          <a class="link" href="portfolio/coffeehouse.html" aria-label="Leggi il case study di CoffeeHouse">Leggi il case study</a>
+        </div>
+      </article>
+      <article>
+        <div class="poster">E se prendessi<br><em>ogni venerdì</em><br>di ferie?</div>
+        <div>
+          <p class="label">Progetto personale · Android</p>
           <h3>Holidays</h3>
           <h4>Trasformare un’esigenza in un’opportunità</h4>
           <p>Un’applicazione mobile personale per pianificare ferie e permessi, stimare la disponibilità futura e ridurre la necessità di consultare ripetutamente il cedolino. Un’esplorazione dello sviluppo mobile assistito dall’intelligenza artificiale.</p>
           <p>In sviluppo, in preparazione al rilascio Android.</p>
-        </article>
-      </div>
+        </div>
+      </article>
     </section>
     <section class="wrap beyond">
       <div class="diptych">
@@ -87,7 +93,6 @@
       <div>
         <h2>Oltre il <em>software</em></h2>
         <p>La fotografia, la grafica e l’illustrazione fanno parte del mio modo di osservare il mondo. Sono spazi in cui coltivo curiosità, sperimento linguaggi visivi e do forma alla mia personalità: una sensibilità che porto anche nel design delle esperienze digitali.</p>
-        <a class="link" href="aboutme.html">Conosci il mio percorso ↗</a>
       </div>
     </section>
   </main>
@@ -96,11 +101,11 @@
       <h2>Parliamo di prodotti, tecnologia ed <em>esperienze digitali.</em></h2>
       <p>Mi interessa confrontarmi con persone e team che vogliono affrontare problemi complessi e contribuire in modo consapevole all’evoluzione dei prodotti.</p>
       <div class="actions">
-        <a class="link" href="mailto:giorgia.paparazzo@gmail.com">Email ↗</a>
-        <a class="link" href="https://www.linkedin.com/in/giorgia-p-49a30a232/">LinkedIn ↗</a>
-        <a class="link" href="https://github.com/gpaparaz?tab=repositories">GitHub ↗</a>
+        <a class="link" href="mailto:giorgia.paparazzo@gmail.com">Email</a>
+        <a class="link" href="https://www.linkedin.com/in/giorgia-p-49a30a232/">LinkedIn</a>
+        <a class="link" href="https://github.com/gpaparaz?tab=repositories">GitHub</a>
       </div>
-      <div class="end">© Giorgia Paparazzo <a href="#inizio">Torna su ↑</a></div>
+      <div class="end">© Giorgia Paparazzo <a href="#inizio">Torna su</a></div>
     </div>
   </footer>
 </body>
