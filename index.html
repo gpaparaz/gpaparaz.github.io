@@ -1,123 +1,278 @@
-﻿<!doctype html>
+﻿<!DOCTYPE html>
 <html lang="it">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Giorgia Paparazzo | Sviluppo software, UX e prodotto</title>
-  <meta name="description" content="Sono Giorgia Paparazzo, Full Stack Developer e UX/UI Designer. Racconto le scelte di prodotto, design e sviluppo dietro Epimetheus, CoffeeHouse e Holidays.">
-  <link rel="icon" href="images/coffee-raven.png">
-  <link rel="stylesheet" href="assets/css/home.css">
-  <script defer src="assets/js/home.js"></script>
-</head>
-<body id="inizio">
-  <a class="skip" href="#contenuto">Vai al contenuto</a>
-  <header class="wrap">
-    <a class="brand" href="#inizio" aria-label="Giorgia Paparazzo, inizio"><img src="images/coffee-raven-b.png" alt="" width="58" height="58">gpaparaz</a>
-    <nav aria-label="Principale">
-      <a href="#progetti">Progetti</a>
-      <a href="aboutme.html">Chi sono</a>
-      <a href="#contatti">Contatti</a>
-    </nav>
-  </header>
-  <main id="contenuto">
-    <section class="hero" aria-labelledby="nome" aria-roledescription="carosello">
-      <picture>
-        <source media="(max-width: 600px)" srcset="images/home/bosco-small.webp">
-        <img src="images/home/bosco.webp" width="1500" height="1000" alt="Fogliame rosso tra i tronchi di un bosco in autunno" fetchpriority="high">
-      </picture>
-      <picture aria-hidden="true">
-        <img src="images/home/lago.webp" width="1600" height="1067" fetchpriority="low" alt="Montagne riflesse nelle acque di un lago alpino">
-      </picture>
-      <picture aria-hidden="true">
-        <img src="images/home/dolomiti.webp" width="1600" height="1200" fetchpriority="low" alt="Cime delle Dolomiti sopra un pendio innevato">
-      </picture>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Giorgia Paparazzo | Sviluppo software, UX e prodotto</title>
+    <meta
+      name="description"
+      content="Sono Giorgia Paparazzo, Full Stack Developer e UX/UI Designer. Racconto le scelte di prodotto, design e sviluppo dietro Epimetheus, CoffeeHouse e Holidays."
+    />
+    <link rel="icon" href="images/coffee-raven.png" />
+    <link rel="stylesheet" href="assets/css/home.css" />
+    <script defer src="assets/js/home.js"></script>
+  </head>
+  <body id="inizio">
+    <a class="skip" href="#contenuto">Vai al contenuto</a>
+    <header class="wrap">
+      <a class="brand" href="#inizio" aria-label="Giorgia Paparazzo, inizio"
+        ><img
+          src="images/coffee-raven-b.png"
+          alt=""
+          width="58"
+          height="58"
+        />gpaparaz</a
+      >
+      <nav aria-label="Principale">
+        <a href="#progetti">Progetti</a>
+        <a href="aboutme.html">Chi sono</a>
+        <a href="#contatti">Contatti</a>
+      </nav>
+    </header>
+    <main id="contenuto">
+      <section
+        class="hero"
+        aria-labelledby="nome"
+        aria-roledescription="carosello"
+      >
+        <picture>
+          <source
+            media="(max-width: 600px)"
+            srcset="images/home/bosco-small.webp"
+          />
+          <img
+            src="images/home/bosco.webp"
+            width="1500"
+            height="1000"
+            alt="Fogliame rosso tra i tronchi di un bosco in autunno"
+            fetchpriority="high"
+          />
+        </picture>
+        <picture aria-hidden="true">
+          <img
+            src="images/home/lago.webp"
+            width="1600"
+            height="1067"
+            fetchpriority="low"
+            alt="Montagne riflesse nelle acque di un lago alpino"
+          />
+        </picture>
+        <picture aria-hidden="true">
+          <img
+            src="images/home/dolomiti.webp"
+            width="1600"
+            height="1200"
+            fetchpriority="low"
+            alt="Cime delle Dolomiti sopra un pendio innevato"
+          />
+        </picture>
+        <div class="wrap">
+          <p class="role">Full Stack Developer &amp; UX/UI Designer</p>
+          <h1 id="nome">Giorgia <em>Paparazzo</em></h1>
+          <div class="stories" aria-live="polite" aria-atomic="true">
+            <p>
+              <strong lang="en">Software Engineering</strong> Trasformare la
+              complessità in soluzioni affidabili.
+            </p>
+            <p aria-hidden="true">
+              <strong lang="en">User Experience</strong> Progettare esperienze a
+              partire dalle persone.
+            </p>
+            <p aria-hidden="true">
+              <strong lang="en">Product Thinking</strong> Comprendere i problemi
+              prima di definire le soluzioni.
+            </p>
+          </div>
+          <div
+            class="photos"
+            role="group"
+            aria-label="Dimensioni professionali"
+            hidden
+          >
+            <button type="button" aria-label="Slide precedente">←</button>
+            <button type="button" aria-label="Slide successiva">→</button>
+          </div>
+        </div>
+      </section>
+      <div class="wrap intro">
+        <p class="statement">
+          Con una formazione in Informatica e User Experience Design, affronto
+          lo sviluppo software attraverso un approccio
+          <em>multidisciplinare.</em>
+        </p>
+        <div>
+          <p>
+            Il mio lavoro va oltre la scrittura del codice e comprende l’analisi
+            dei requisiti funzionali, la progettazione dell’esperienza utente,
+            la valutazione della fattibilità tecnica, la qualità del software e
+            il miglioramento continuo del prodotto.
+          </p>
+          <p>
+            Mi interessa comprendere problemi complessi, tradurli in soluzioni
+            strutturate e contribuire alle decisioni che definiscono
+            l’evoluzione dei prodotti digitali.
+          </p>
+        </div>
+      </div>
+      <section class="wrap work" id="progetti">
+        <h2>Progetti selezionati</h2>
+        <article>
+          <img
+            loading="lazy"
+            src="images/home/Epimetheus.webp"
+            width="802"
+            height="510"
+            alt="Epimetheus su laptop con la pagina dei risultati"
+          />
+          <div>
+            <p class="label">Tesi magistrale · 2024</p>
+            <h3>Epimetheus</h3>
+            <h4>Affrontare la complessità</h4>
+            <p>
+              Reingegnerizzazione di un'applicazione web sperimentale di
+              supporto alle decisioni mediche. Un progetto che unisce
+              coordinamento del team, progettazione dell'esperienza utente e
+              architettura software.
+            </p>
+            <a
+              class="link"
+              href="portfolio/epimetheus.html"
+              aria-label="Leggi il case study di Epimetheus"
+              >Leggi il case study</a
+            >
+          </div>
+        </article>
+        <article>
+          <img
+            loading="lazy"
+            src="images/home/coffeehouse-landing.webp"
+            width="802"
+            height="510"
+            alt="Prototipo mobile CoffeeHouse e illustrazione della tazza da asporto"
+          />
+          <div>
+            <p class="label">Google UX Design Professional Certificate</p>
+            <h3>CoffeeHouse</h3>
+            <h4>Progettare a partire dalle persone</h4>
+            <p>
+              Progettazione di un'esperienza digitale per l'acquisto di caffè e
+              la prenotazione di bevande, dall'analisi dei bisogni degli utenti
+              alla validazione del prototipo.
+            </p>
+            <a
+              class="link"
+              href="portfolio/coffeehouse.html"
+              aria-label="Leggi il case study di CoffeeHouse"
+              >Leggi il case study</a
+            >
+          </div>
+        </article>
+        <article>
+          <img
+            loading="lazy"
+            src="images/home/holidays_mobile_app.png"
+            width="802"
+            height="510"
+            alt="Vignetta presentativa Holidays"
+          />
+          <div>
+            <p class="label">Progetto personale · Android</p>
+            <h3>Holidays</h3>
+            <h4>Trasformare un’esigenza in un’opportunità</h4>
+            <p>
+              Un'applicazione mobile per monitorare ferie e permessi,
+              pianificare le assenze e simulare scenari futuri. Un progetto
+              indipendente nato da un'esigenza concreta e sviluppato con il
+              supporto dell'intelligenza artificiale.
+            </p>
+            <p>In sviluppo, in preparazione al rilascio Android.</p>
+            <a
+              class="link"
+              href="portfolio/holidays.html"
+              aria-label="Leggi il case study di Holidays"
+              >Leggi il case study</a
+            >
+          </div>
+        </article>
+      </section>
+      <section class="wrap beyond">
+        <div class="diptych">
+          <button
+            type="button"
+            aria-label="Cascata nel bosco innevato, mostra il campanile in Val Venosta"
+            aria-pressed="false"
+          >
+            <span>
+              <img
+                loading="lazy"
+                src="images/home/cascata.webp"
+                width="740"
+                height="1110"
+                alt="Cascata nel bosco innevato"
+              />
+              <img
+                loading="lazy"
+                src="images/foto/val_venosta.jpg"
+                alt="Campanile che emerge dalle acque del lago di Resia"
+              />
+            </span>
+          </button>
+          <button
+            type="button"
+            aria-label="Foglie di magnolia, mostra le conchiglie"
+            aria-pressed="false"
+          >
+            <span>
+              <img
+                loading="lazy"
+                src="images/home/magnolia.webp"
+                width="680"
+                height="1020"
+                alt="Dettaglio arancione tra le foglie scure della magnolia"
+              />
+              <img
+                loading="lazy"
+                src="images/foto/conchiglie.jpg"
+                alt="Piccole conchiglie sulla roccia"
+              />
+            </span>
+          </button>
+        </div>
+        <div>
+          <h2>Oltre il <em>software</em></h2>
+          <p>
+            La fotografia, la grafica e l’illustrazione fanno parte del mio modo
+            di osservare il mondo. Sono spazi in cui coltivo curiosità,
+            sperimento linguaggi visivi e do forma alla mia personalità: una
+            sensibilità che porto anche nel design delle esperienze digitali.
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer id="contatti">
       <div class="wrap">
-        <p class="role">Full Stack Developer &amp; UX/UI Designer</p>
-        <h1 id="nome">Giorgia <em>Paparazzo</em></h1>
-        <div class="stories" aria-live="polite" aria-atomic="true">
-          <p><strong lang="en">Software Engineering</strong> Trasformare la complessità in soluzioni affidabili.</p>
-          <p aria-hidden="true"><strong lang="en">User Experience</strong> Progettare esperienze a partire dalle persone.</p>
-          <p aria-hidden="true"><strong lang="en">Product Thinking</strong> Comprendere i problemi prima di definire le soluzioni.</p>
+        <h2>
+          Parliamo di prodotti, tecnologia ed <em>esperienze digitali.</em>
+        </h2>
+        <p>
+          Hai un progetto in mente o vuoi propormi una collaborazione? Scrivimi
+          via email o su LinkedIn.
+        </p>
+        <div class="actions">
+          <a class="link" href="mailto:giorgia.paparazzo@gmail.com">Email</a>
+          <a
+            class="link"
+            href="https://www.linkedin.com/in/giorgia-p-49a30a232/"
+            >LinkedIn</a
+          >
+          <a class="link" href="https://github.com/gpaparaz?tab=repositories"
+            >GitHub</a
+          >
         </div>
-        <div class="photos" role="group" aria-label="Dimensioni professionali" hidden>
-          <button type="button" aria-label="Slide precedente">←</button>
-          <button type="button" aria-label="Slide successiva">→</button>
+        <div class="end">
+          © Giorgia Paparazzo <a href="#inizio">Torna su</a>
         </div>
       </div>
-    </section>
-    <div class="wrap intro">
-      <p class="statement">Con una formazione in Informatica e User Experience Design, affronto lo sviluppo software attraverso un approccio <em>multidisciplinare.</em></p>
-      <div>
-        <p>Il mio lavoro va oltre la scrittura del codice e comprende l’analisi dei requisiti funzionali, la progettazione dell’esperienza utente, la valutazione della fattibilità tecnica, la qualità del software e il miglioramento continuo del prodotto.</p>
-        <p>Mi interessa comprendere problemi complessi, tradurli in soluzioni strutturate e contribuire alle decisioni che definiscono l’evoluzione dei prodotti digitali.</p>
-      </div>
-    </div>
-    <section class="wrap work" id="progetti">
-      <h2>Progetti selezionati</h2>
-      <article>
-        <img loading="lazy" src="images/home/Epimetheus.webp" width="802" height="510" alt="Epimetheus su laptop con la pagina dei risultati">
-        <div>
-          <p class="label">Tesi magistrale · 2024</p>
-          <h3>Epimetheus</h3>
-          <h4>Affrontare la complessità</h4>
-          <p>Reingegnerizzazione di un'applicazione web sperimentale di supporto alle decisioni mediche. Un progetto che unisce coordinamento del team, progettazione dell'esperienza utente e architettura software.</p>
-          <a class="link" href="portfolio/epimetheus.html" aria-label="Leggi il case study di Epimetheus">Leggi il case study</a>
-        </div>
-      </article>
-      <article>
-        <img loading="lazy" src="images/home/coffeehouse-landing.webp" width="802" height="510" alt="Prototipo mobile CoffeeHouse e illustrazione della tazza da asporto">
-        <div>
-          <p class="label">Google UX Design Professional Certificate</p>
-          <h3>CoffeeHouse</h3>
-          <h4>Progettare a partire dalle persone</h4>
-          <p>Progettazione di un'esperienza digitale per l'acquisto di caffè e la prenotazione di bevande, dall'analisi dei bisogni degli utenti alla validazione del prototipo.</p>
-          <a class="link" href="portfolio/coffeehouse.html" aria-label="Leggi il case study di CoffeeHouse">Leggi il case study</a>
-        </div>
-      </article>
-      <article>
-        <div class="poster">E se prendessi<br><em>ogni venerdì</em><br>di ferie?</div>
-        <div>
-          <p class="label">Progetto personale · Android</p>
-          <h3>Holidays</h3>
-          <h4>Trasformare un’esigenza in un’opportunità</h4>
-          <p>Un'applicazione mobile per monitorare ferie e permessi, pianificare le assenze e simulare scenari futuri. Un progetto indipendente nato da un'esigenza concreta e sviluppato con il supporto dell'intelligenza artificiale.</p>
-          <p>In sviluppo, in preparazione al rilascio Android.</p>
-          <a class="link" href="portfolio/holidays.html" aria-label="Leggi il case study di Holidays">Leggi il case study</a>
-        </div>
-      </article>
-    </section>
-    <section class="wrap beyond">
-      <div class="diptych">
-        <button type="button" aria-label="Cascata nel bosco innevato, mostra il campanile in Val Venosta" aria-pressed="false">
-          <span>
-            <img loading="lazy" src="images/home/cascata.webp" width="740" height="1110" alt="Cascata nel bosco innevato">
-            <img loading="lazy" src="images/foto/val_venosta.jpg" alt="Campanile che emerge dalle acque del lago di Resia">
-          </span>
-        </button>
-        <button type="button" aria-label="Foglie di magnolia, mostra le conchiglie" aria-pressed="false">
-          <span>
-            <img loading="lazy" src="images/home/magnolia.webp" width="680" height="1020" alt="Dettaglio arancione tra le foglie scure della magnolia">
-            <img loading="lazy" src="images/foto/conchiglie.jpg" alt="Piccole conchiglie sulla roccia">
-          </span>
-        </button>
-      </div>
-      <div>
-        <h2>Oltre il <em>software</em></h2>
-        <p>La fotografia, la grafica e l’illustrazione fanno parte del mio modo di osservare il mondo. Sono spazi in cui coltivo curiosità, sperimento linguaggi visivi e do forma alla mia personalità: una sensibilità che porto anche nel design delle esperienze digitali.</p>
-      </div>
-    </section>
-  </main>
-  <footer id="contatti">
-    <div class="wrap">
-      <h2>Parliamo di prodotti, tecnologia ed <em>esperienze digitali.</em></h2>
-      <p>Hai un progetto in mente o vuoi propormi una collaborazione? Scrivimi via email o su LinkedIn.</p>
-      <div class="actions">
-        <a class="link" href="mailto:giorgia.paparazzo@gmail.com">Email</a>
-        <a class="link" href="https://www.linkedin.com/in/giorgia-p-49a30a232/">LinkedIn</a>
-        <a class="link" href="https://github.com/gpaparaz?tab=repositories">GitHub</a>
-      </div>
-      <div class="end">© Giorgia Paparazzo <a href="#inizio">Torna su</a></div>
-    </div>
-  </footer>
-</body>
+    </footer>
+  </body>
 </html>
