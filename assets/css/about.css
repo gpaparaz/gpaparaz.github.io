@@ -3,8 +3,6 @@ header nav [aria-current="page"] {background-size:100% 2px,100% 1px}
 main {
   --column: 12.5rem;
   --gap: clamp(2rem, 4vw, 4rem);
-  --muted: #d5d0ca;
-  --accent: #d5b9ab;
   overflow-wrap: anywhere;
 }
 .profile,.resume {
@@ -12,17 +10,17 @@ main {
   grid-template-columns:var(--column) minmax(0,1fr);
   gap:var(--gap);
   padding-block:var(--space);
-  border-top:1px solid var(--line);
+  border-top:1px solid var(--color-line);
 }
 .profile {grid-template-columns:1fr; gap:1.5rem}
 .profile h1 {font-size:clamp(2.7rem,4vw,3.55rem); margin:0}
 .opening {
   margin:0;
-  color:var(--muted);
+  color:var(--color-muted);
   text-wrap:pretty;
 }
 main p:not(.opening,.period,.position),dd {
-  color:var(--muted);
+  color:var(--color-muted);
   max-width:67ch;
   margin: .7rem 0 0;
 }
@@ -34,20 +32,20 @@ main p:not(.opening,.period,.position),dd {
   flex-direction:column;
   gap:0;
   padding-left:1.35rem;
-  border-left:3px solid var(--wine);
+  border-left:3px solid var(--color-wine);
   font-size:1rem;
 }
 .contents a {padding-block:.55rem}
 .sections section+section {
   margin-top:var(--space);
   padding-top:var(--space);
-  border-top:1px solid var(--line);
+  border-top:1px solid var(--color-line);
 }
 main h2 {font-size:clamp(2rem,1.3rem + 2vw,3.35rem); margin-bottom:2.4rem}
 main h3 {font-size:clamp(1.65rem,1.25rem + 1vw,2.3rem); letter-spacing:-.03em}
 main h4 {margin-top:1.5rem; font-size:1rem}
 ol,dl {padding:0; margin:0; list-style:none}
-.timeline {margin-left:.35rem; border-left:1px solid var(--line)}
+.timeline {margin-left:.35rem; border-left:1px solid var(--color-line)}
 .timeline li {position:relative; padding-left:1.6rem}
 .timeline h3 {margin-top:0}
 .timeline li+li,.education li+li {margin-top:2.7rem}
@@ -59,10 +57,10 @@ ol,dl {padding:0; margin:0; list-style:none}
   width:.65rem;
   height:.65rem;
   border-radius:50%;
-  background:var(--accent);
+  background:var(--color-accent);
 }
-.timeline li:first-child::before {background:#de5043}
-.period {margin:0; color:var(--accent); font-size:.88rem; letter-spacing:.03em}
+.timeline li:first-child::before {background:var(--color-danger)}
+.period {margin:0; color:var(--color-accent); font-size:.88rem; letter-spacing:.03em}
 .position,dt {font-weight:bold; margin:0; line-height:1.4}
 .skills {display:grid; gap:2rem var(--gap)}
 .skills dt {font:italic 1.55rem/1.2 var(--serif)}
@@ -86,7 +84,7 @@ ol,dl {padding:0; margin:0; list-style:none}
 @media (max-width:1050px) {
   .tools {grid-template-columns:repeat(2,minmax(0,1fr))}
 }
-main .languages {margin-top:2rem; padding-top:1.5rem; border-top:1px solid var(--line)}
+main .languages {margin-top:2rem; padding-top:1.5rem; border-top:1px solid var(--color-line)}
 #curriculum h2 {margin-bottom:1rem}
 @media (min-width:1051px) and (min-height:521px) {
   .resume {padding-bottom:0}

@@ -14,7 +14,7 @@
 	#header {
 		@include vendor('display', 'flex');
 		background-color: _palette(bg-alt);
-		box-shadow: 0 0 0.25em 0 rgba(0,0,0,0.15);
+		box-shadow: 0 0 0.25em 0 _palette(legacy-shadow);
 		cursor: default;
 		font-weight: _font(weight-bold);
 		height: 3.25em;
@@ -250,7 +250,7 @@
 	#header-inner{
 		@include vendor('display', 'flex');
 		background-color: _palette(bg-alt) !important;
-		box-shadow: 0 0 0.25em 0 rgba(0,0,0,0.15);
+		box-shadow: 0 0 0.25em 0 _palette(legacy-shadow);
 		cursor: default;
 		font-weight: _font(weight-bold);
 		height: 3.25em;

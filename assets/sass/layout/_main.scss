@@ -29,9 +29,8 @@
 			background-position: center;
 			background-repeat: no-repeat;
 			background-size: cover;
-			background-color: rgb(238, 238, 238);
+			background-color: _palette(legacy-surface-muted);
 			padding-bottom: 2.5em;
-			// background: rgb(236, 236, 236)!important;
 			// color: black !important;
 			h1, h2{
 				color: black !important;
@@ -42,9 +41,9 @@
 					
 			.tag{
 				font-size: 0.7em;
-				border: #790000 1px solid;
-				color: #fff;
-				background-color: #790000;
+				border: _palette(bg-alt) 1px solid;
+				color: _palette(legacy-surface-light);
+				background-color: _palette(bg-alt);
 				padding: 5px;
 				border-radius: 10px;
 			}
@@ -66,7 +65,7 @@
 			}
 
 			.image{
-				box-shadow: rgba(0, 0, 0, 0.15) 0px 10px 20px, rgba(0, 0, 0, 0.20) 0px 6px 6px;
+				box-shadow: _palette(legacy-shadow) 0px 10px 20px, _palette(legacy-shadow-strong) 0px 6px 6px;
 				border-radius: 5px;
 			}
 
@@ -84,8 +83,8 @@
 			.row{
 				.tag-about{
 					border: _palette(highligh) 1px solid;
-					color: #fff;
-					background-color: #790000;
+					color: _palette(legacy-surface-light);
+					background-color: _palette(bg-alt);
 					padding: 5px;
 					border-radius: 10px;
 				}
@@ -155,7 +154,7 @@
 			}
 
 			.image{
-				box-shadow: rgba(0, 0, 0, 0.15) 0px 10px 20px, rgba(0, 0, 0, 0.20) 0px 6px 6px;
+				box-shadow: _palette(legacy-shadow) 0px 10px 20px, _palette(legacy-shadow-strong) 0px 6px 6px;
 				border-radius: 5px;
 			}
 
@@ -173,8 +172,8 @@
 			.row{
 				.tag-about{
 					border: _palette(highligh) 1px solid;
-					color: #fff;
-					background-color: #790000;
+					color: _palette(legacy-surface-light);
+					background-color: _palette(bg-alt);
 					padding: 5px;
 					border-radius: 10px;
 				}
@@ -206,7 +205,7 @@
 			  
 				.card{
 					border-radius: 5px;
-					background-color: #FFF;
+					background-color: _palette(legacy-surface-light);
 
 					&.swiper-slide{
 						height: auto !important;
@@ -272,11 +271,11 @@
 					.name{
 						font-size: 18px;
 						font-weight: 500;
-						color: #333;
+						color: _palette(legacy-text-dark);
 					}
 				  .description{
 					font-size: 14px;
-					color: #707070;
+					color: _palette(legacy-text-muted);
 					text-align: center;
 				  }
 			  	}
@@ -294,7 +293,7 @@
 			}			
 		
 			.swiper-navBtn{
-				color: #790000;
+				color: _palette(bg-alt);
 				transition: color 0.3s ease;
 
 				@include breakpoint('<=large') {
@@ -302,7 +301,7 @@
 				}
 			}
 			.swiper-navBtn:hover{
-			color: #b81212;
+			color: _palette(legacy-hover);
 			}
 			.swiper-navBtn::before,
 			.swiper-navBtn::after{
@@ -315,11 +314,11 @@
 			left: 0;
 			}
 			.swiper-pagination-bullet{
-			background-color: #790000;
+			background-color: _palette(bg-alt);
 			opacity: 1;
 			}
 			.swiper-pagination-bullet-active{
-			background-color: #b81212;
+			background-color: _palette(legacy-hover);
 			}
 		}
 	}

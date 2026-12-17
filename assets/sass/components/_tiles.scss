@@ -116,13 +116,13 @@
 			&:nth-child(6n - 4) {
 				&:before {
 					//background-color: _palette(accent2);
-					background-color: #000000;
+					background-color: _palette(bg);
 				}
 			}
 
 			&:nth-child(6n - 3) {
 				&:before {
-					background-color: #000000;
+					background-color: _palette(bg);
 				}
 			}
 

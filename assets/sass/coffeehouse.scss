@@ -21,11 +21,11 @@
       width: 100%;
       max-height: 34rem;
       object-fit: contain;
-      background: #100b09;
+      background: var(--color-image-background);
     }
 
     figcaption {
-      color: #aaa39c;
+      color: var(--color-caption);
       font-size: 0.82rem;
       margin-top: 0.55rem;
     }
@@ -44,7 +44,7 @@
 
     strong {
       display: block;
-      color: #e4d8cf;
+      color: var(--color-accent-soft);
       font: italic 1.2rem / 1.2 var(--serif);
       margin-bottom: 0.35rem;
     }
@@ -67,11 +67,11 @@
       height: auto;
       max-width: 700px;
       object-fit: contain;
-      background: #f7f6f3;
+      background: var(--color-image-matte);
     }
 
     figcaption {
-      color: #aaa39c;
+      color: var(--color-caption);
       font-size: 0.84rem;
       line-height: 1.45;
       margin-top: 0.6rem;
@@ -96,11 +96,11 @@
       height: clamp(340px, 52vw, 560px);
       object-fit: contain;
       object-position: center top;
-      background: #f7f6f3;
+      background: var(--color-image-matte);
     }
 
     figcaption {
-      color: #aaa39c;
+      color: var(--color-caption);
       font-size: 0.84rem;
       line-height: 1.45;
       margin-top: 0.6rem;
@@ -115,7 +115,7 @@
     margin-top: 0.5rem;
 
     h3 {
-      color: var(--paper);
+      color: var(--color-paper);
       font: italic clamp(1.3rem, 1.1rem + 0.5vw, 1.7rem) / 1.2 var(--serif);
       margin: 0 0 0.65rem;
     }
@@ -141,11 +141,11 @@
       width: 100%;
       height: clamp(350px, 50vw, 560px);
       object-fit: contain;
-      background: #100b09;
+      background: var(--color-image-background);
     }
 
     figcaption {
-      color: #aaa39c;
+      color: var(--color-caption);
       font-size: 0.84rem;
       line-height: 1.45;
       margin-top: 0.6rem;
@@ -154,7 +154,7 @@
 
   .coffee-causality-note {
     grid-column: 2;
-    color: #aaa39c !important;
+    color: var(--color-caption) !important;
     font-size: 0.84rem;
     line-height: 1.45;
     margin: 0.4rem 0 0;
@@ -177,11 +177,11 @@
       height: clamp(340px, 55vw, 550px);
       object-fit: contain;
       object-position: center top;
-      background: #100b09;
+      background: var(--color-image-background);
     }
 
     figcaption {
-      color: #aaa39c;
+      color: var(--color-caption);
       font-size: 0.84rem;
       line-height: 1.45;
       margin-top: 0.6rem;
@@ -196,7 +196,7 @@
     margin-top: 1.5rem;
 
     h3 {
-      color: var(--paper);
+      color: var(--color-paper);
       font: italic 1.3rem / 1.2 var(--serif);
       margin: 0 0 0.45rem;
     }
