@@ -1,0 +1,205 @@
+.holidays-case .holidays-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.15rem clamp(1.5rem, 3.2vw, 3.25rem);
+  align-items: flex-start;
+}
+.holidays-case .holidays-facts > div {
+  flex: 0 1 auto;
+  max-width: 20rem;
+}
+.holidays-case .holidays-hero-screens {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(0.8rem, 2.2vw, 2rem);
+  margin-top: 1.2rem;
+  align-items: start;
+}
+.holidays-case .holidays-hero-screens figure {
+  min-width: 0;
+  margin: 0;
+}
+.holidays-case .holidays-hero-screens img {
+  display: block;
+  width: 100%;
+  height: clamp(300px, 42vw, 490px);
+  -o-object-fit: contain;
+     object-fit: contain;
+  -o-object-position: center top;
+     object-position: center top;
+  background: #100b09;
+}
+.holidays-case .holidays-hero-screens figcaption {
+  color: #aaa39c;
+  font-size: 0.82rem;
+  margin-top: 0.55rem;
+}
+.holidays-case .holidays-demo-note {
+  grid-column: 1/-1;
+  color: #aaa39c;
+  font-size: 0.8rem;
+  margin: -0.5rem 0 0;
+}
+.holidays-case .holidays-origin, .holidays-case .holidays-need, .holidays-case .holidays-decision, .holidays-case .holidays-development, .holidays-case .holidays-quality {
+  grid-column: 2;
+  min-width: 0;
+}
+.holidays-case .holidays-origin blockquote {
+  color: #e4d8cf;
+  font: italic clamp(1.55rem, 2.3vw, 2.25rem)/1.3 var(--serif);
+  margin: 0 0 1.2rem;
+  max-width: 30ch;
+}
+.holidays-case .holidays-need, .holidays-case .holidays-decision, .holidays-case .holidays-development, .holidays-case .holidays-quality > div:last-child {
+  display: grid;
+  gap: 0.8rem;
+  align-content: start;
+}
+.holidays-case .holidays-need p, .holidays-case .holidays-decision p, .holidays-case .holidays-development p, .holidays-case .holidays-quality p {
+  margin: 0;
+}
+.holidays-case .holidays-balance-views {
+  grid-column: 2;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+  gap: clamp(0.9rem, 2vw, 1.8rem);
+  margin-top: 0.5rem;
+}
+.holidays-case .holidays-balance-views figure {
+  min-width: 0;
+  margin: 0;
+}
+.holidays-case .holidays-balance-views img {
+  display: block;
+  width: 100%;
+  height: clamp(340px, 38vw, 470px);
+  -o-object-fit: contain;
+     object-fit: contain;
+  -o-object-position: center top;
+     object-position: center top;
+  background: #100b09;
+}
+.holidays-case .holidays-balance-views figcaption {
+  display: grid;
+  gap: 0.4rem;
+  margin-top: 0.65rem;
+}
+.holidays-case .holidays-balance-views figcaption strong {
+  color: var(--paper);
+  font: italic 1.3rem/1.2 var(--serif);
+}
+.holidays-case .holidays-balance-views figcaption span {
+  color: #d5d0ca;
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+.holidays-case .case-section > .source-note {
+  grid-column: 2;
+}
+.holidays-case .holidays-feature-list {
+  grid-column: 2;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.2rem clamp(1.2rem, 2.6vw, 2.4rem);
+  margin-top: 1.35rem;
+}
+.holidays-case .holidays-feature-list article {
+  min-width: 0;
+}
+.holidays-case .holidays-feature-list h3 {
+  color: var(--paper);
+  font: italic 1.25rem/1.2 var(--serif);
+  margin: 0 0 0.4rem;
+}
+.holidays-case .holidays-feature-list p {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin: 0;
+}
+.holidays-case .holidays-decision figure {
+  margin: 0.5rem 0 0;
+}
+.holidays-case .holidays-decision img {
+  display: block;
+  width: min(100%, 390px);
+  height: clamp(340px, 38vw, 470px);
+  -o-object-fit: contain;
+     object-fit: contain;
+  -o-object-position: left top;
+     object-position: left top;
+  background: #100b09;
+}
+.holidays-case .holidays-decision figcaption {
+  color: #aaa39c;
+  font-size: 0.82rem;
+  margin-top: 0.55rem;
+}
+.holidays-case .holidays-development dl {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem 2rem;
+  margin: 0.5rem 0 0;
+}
+.holidays-case .holidays-development dl > div {
+  flex: 0 1 auto;
+  max-width: 18rem;
+}
+.holidays-case .holidays-development dt {
+  color: #d5b9ab;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.holidays-case .holidays-development dd {
+  color: var(--paper);
+  font-size: 0.9rem;
+  margin: 0.25rem 0 0;
+}
+.holidays-case .holidays-quality {
+  grid-template-columns: minmax(9rem, 0.7fr) minmax(0, 1.3fr);
+  gap: clamp(1rem, 3vw, 2.5rem);
+}
+.holidays-case .holidays-test-result {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: baseline;
+  -moz-column-gap: 0.8rem;
+       column-gap: 0.8rem;
+  row-gap: 0.1rem;
+}
+.holidays-case .holidays-test-result strong {
+  color: #e4d8cf;
+  font: normal clamp(2.2rem, 4vw, 3.8rem)/1 var(--serif);
+}
+.holidays-case .holidays-test-result span {
+  color: #d5d0ca;
+  font-size: 0.88rem;
+}
+@media (max-width: 850px) {
+  .holidays-case .holidays-origin, .holidays-case .holidays-need, .holidays-case .holidays-decision, .holidays-case .holidays-development, .holidays-case .holidays-quality, .holidays-case .holidays-balance-views, .holidays-case .holidays-feature-list, .holidays-case .case-section > .source-note {
+    grid-column: 1;
+  }
+}
+@media (max-width: 600px) {
+  .holidays-case .holidays-facts {
+    -moz-column-gap: 1.4rem;
+         column-gap: 1.4rem;
+    row-gap: 0.9rem;
+  }
+  .holidays-case .holidays-hero-screens, .holidays-case .holidays-balance-views, .holidays-case .holidays-feature-list {
+    grid-template-columns: 1fr;
+  }
+  .holidays-case .holidays-hero-screens img, .holidays-case .holidays-balance-views img {
+    height: min(125vw, 500px);
+  }
+  .holidays-case .holidays-demo-note {
+    margin-top: 0;
+  }
+  .holidays-case .holidays-quality {
+    grid-template-columns: 1fr;
+  }
+  .holidays-case .holidays-test-result {
+    max-width: 18rem;
+  }
+}/*# sourceMappingURL=holidays.css.map */

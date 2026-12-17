@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Holidays | Case study di Giorgia Paparazzo</title>
+    <meta name="description" content="Holidays: un'app Android personale per monitorare ferie e permessi, registrare assenze e valutare scenari futuri." />
+    <link rel="icon" href="../images/coffee-raven.png" />
+    <link rel="stylesheet" href="../assets/css/home.css" />
+    <link rel="stylesheet" href="../assets/sass/case-study.css" />
+    <link rel="stylesheet" href="../assets/sass/holidays.css" />
+  </head>
+  <body id="inizio" class="holidays-case">
+    <a class="skip" href="#contenuto">Vai al contenuto</a>
+    <header class="wrap">
+      <a class="brand" href="../index.html" aria-label="Giorgia Paparazzo, homepage"><img src="../images/coffee-raven-b.png" alt="" width="58" height="58" />gpaparaz</a>
+      <nav aria-label="Principale">
+        <a href="../index.html#progetti">Progetti</a>
+        <a href="../aboutme.html">Chi sono</a>
+        <a href="../index.html#contatti">Contatti</a>
+      </nav>
+    </header>
+
+    <main id="contenuto">
+      <section class="case-intro wrap" aria-labelledby="project-title">
+        <div class="intro-copy">
+          <p class="context">Progetto personale · Android</p>
+          <h1 id="project-title">Holidays</h1>
+          <p class="dek">Pianificare il proprio tempo libero.</p>
+          <p class="summary">Un'applicazione mobile per monitorare e pianificare ferie e permessi, nata da un'esigenza personale e cresciuta fino a diventare un progetto in preparazione al rilascio pubblico.</p>
+        </div>
+        <dl class="facts holidays-facts">
+          <div><dt>Contesto</dt><dd>Progetto personale</dd></div>
+          <div><dt>Contributo</dt><dd>Ideazione, progettazione e sviluppo assistito dall'AI</dd></div>
+          <div><dt>Piattaforma</dt><dd>Android</dd></div>
+          <div><dt>Tecnologie</dt><dd>React Native · Expo · TypeScript · Zustand · SQLite</dd></div>
+          <div><dt>Stato</dt><dd>In preparazione al rilascio</dd></div>
+        </dl>
+        <div class="holidays-hero-screens" aria-label="Schermate dell'applicazione">
+          <figure><img src="../images/case-studies/holidays/home-balance.webp" width="1080" height="2400" alt="Schermata iniziale Holidays con saldi dimostrativi di ferie e permessi" fetchpriority="high" /><figcaption>Disponibilità di oggi</figcaption></figure>
+          <figure><img src="../images/case-studies/holidays/balance-forecast.webp" width="1080" height="2400" alt="Schermata della previsione dei saldi con impegni e uno scenario simulato" /><figcaption>Previsione e scenario</figcaption></figure>
+          <figure><img src="../images/case-studies/holidays/simulation-setup.webp" width="1080" height="2400" alt="Configurazione di un'assenza simulata ricorrente di due ore ogni martedì" /><figcaption>Assenza ricorrente ipotetica</figcaption></figure>
+        </div>
+        <p class="holidays-demo-note">Schermate autentiche dell'app con dati dimostrativi fittizi.</p>
+      </section>
+
+      <section class="case-section wrap" id="origine" aria-labelledby="origin-title">
+        <h2 id="origin-title">L'origine dell'idea</h2>
+        <div class="holidays-origin">
+          <p>Avevo accumulato molte ore di permesso da utilizzare e volevo capire come distribuirle nel tempo. Per valutare le diverse possibilità consultavo il cedolino e rifacevo i calcoli a mano.</p>
+          <p>Da questa esigenza è nata l'idea di uno strumento per pianificare le assenze e stimare la disponibilità futura. L'obiettivo è organizzare il proprio tempo libero, non sostituire i gestionali aziendali.</p>
+        </div>
+      </section>
+
+      <section class="case-section wrap" id="bisogno" aria-labelledby="need-title">
+        <h2 id="need-title">Dal bisogno personale al prodotto</h2>
+        <div class="holidays-need">
+          <p>Nel confronto informale con alcuni colleghi sono emerse abitudini differenti: c'è chi pianifica le ferie in anticipo e chi torna al cedolino o usa strumenti di AI per fare i conti.</p>
+          <p>Da qui ho formulato un'ipotesi di prodotto: conservare il contesto e consultare informazioni aggiornate può rendere più semplice valutare scenari ricorrenti. È uno spunto progettuale, non una validazione di mercato o una ricerca strutturata.</p>
+        </div>
+      </section>
+
+      <section class="case-section wrap" id="funzionalita" aria-labelledby="features-title">
+        <h2 id="features-title">Un saldo, prospettive diverse</h2>
+        <p class="lead">Per pianificare serve distinguere ciò che è disponibile oggi, gli impegni già registrati e le assenze ancora ipotetiche.</p>
+        <div class="holidays-balance-views">
+          <figure><img src="../images/case-studies/holidays/home-balance.webp" width="1080" height="2400" alt="Saldo attuale di ferie e permessi con gli ultimi movimenti" loading="lazy" /><figcaption><strong>Oggi</strong><span>Il saldo attuale considera i movimenti registrati fino alla data odierna.</span></figcaption></figure>
+          <figure><img src="../images/case-studies/holidays/balance-forecast.webp" width="1080" height="2400" alt="Previsione che separa saldo di partenza, maturazione futura e assenze simulate" loading="lazy" /><figcaption><strong>Previsione</strong><span>Gli impegni registrati e la maturazione futura concorrono a una stima.</span></figcaption></figure>
+          <figure><img src="../images/case-studies/holidays/simulation-setup.webp" width="1080" height="2400" alt="Impostazione di una simulazione ricorrente senza registrarla come assenza effettiva" loading="lazy" /><figcaption><strong>Ipotesi</strong><span>Uno scenario temporaneo esplora l'effetto di ulteriori assenze.</span></figcaption></figure>
+        </div>
+        <p class="source-note">Valori e movimenti mostrati nelle immagini sono dati fittizi di esempio. Le simulazioni non modificano le registrazioni effettive.</p>
+        <div class="holidays-feature-list">
+          <article><h3>Monitoraggio e pianificazione</h3><p>Saldi stimati, maturazione mensile configurabile, storico e registrazione delle assenze in base alla settimana lavorativa e al calendario supportato.</p></article>
+          <article><h3>Simulazione</h3><p>Scenari futuri, anche ricorrenti, per valutare l'effetto di ulteriori assenze senza alterare i movimenti registrati.</p></article>
+          <article><h3>Personalizzazione e widget</h3><p>Preferenze per settimana lavorativa, visualizzazione, colori e sfondi; su Android, saldo consultabile anche dalla schermata iniziale.</p></article>
+        </div>
+      </section>
+
+      <section class="case-section wrap" id="decisioni" aria-labelledby="decisions-title">
+        <h2 id="decisions-title">Ridurre i calcoli ripetuti</h2>
+        <div class="holidays-decision">
+          <p>La maturazione automatica delle ore evita di aggiornare manualmente i ratei ogni mese. Il registro resta però indipendente dai sistemi aziendali: l'app non si sincronizza con paghe o gestionali e richiede di inserire le proprie assenze.</p>
+          <p>Le API aziendali possono richiedere autorizzazioni e configurazioni interne. Il saldo calcolato da Holidays è una stima personale: il cedolino resta il riferimento ufficiale.</p>
+          <figure><img src="../images/case-studies/holidays/forecast-timeline.webp" width="1080" height="2400" alt="Dettaglio temporale della simulazione con assenze ricorrenti e maturazioni future" loading="lazy" /><figcaption>La proiezione rende visibili nel tempo maturazioni e assenze simulate.</figcaption></figure>
+        </div>
+      </section>
+
+      <section class="case-section wrap" id="sviluppo" aria-labelledby="development-title">
+        <h2 id="development-title">Sviluppo e sperimentazione</h2>
+        <div class="holidays-development">
+          <p>Dopo aver maturato esperienza professionale nello sviluppo mobile con Flutter, ho scelto Holidays per esplorare React Native e sperimentare uno sviluppo assistito dall'intelligenza artificiale.</p>
+          <p>Ho affrontato in autonomia le regole funzionali, la gestione dello stato con Zustand, la persistenza locale SQLite e l'integrazione con le funzioni native Android, incluso il widget.</p>
+          <dl><div><dt>Interfaccia</dt><dd>React Native · Expo · TypeScript</dd></div><div><dt>Stato applicativo</dt><dd>Zustand</dd></div><div><dt>Dati locali</dt><dd>SQLite</dd></div><div><dt>Integrazione Android</dt><dd>Widget e aggiornamento pianificato</dd></div></dl>
+        </div>
+      </section>
+
+      <section class="case-section wrap" id="qualita" aria-labelledby="quality-title">
+        <h2 id="quality-title">Qualità e stato</h2>
+        <div class="holidays-quality">
+          <div class="holidays-test-result"><strong>56/56</strong><span>test superati</span><strong>10</strong><span>suite</span></div>
+          <div><p>Le verifiche automatiche coprono, tra gli altri aspetti, maturazione delle ore, calendario, aggiornamenti concorrenti, persistenza e aggiornamento del widget.</p>
+            <p class="source-note">Risultato documentato nell'audit del 16 dicembre 2026, sul commit esaminato in quella data. Non costituisce un collaudo completo su dispositivi reali.</p>
+            <p>Il progetto è in preparazione al rilascio Android; non risultano evidenze di pubblicazione sugli store.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contatti"><div class="wrap">
+      <h2>Parliamo di prodotti, tecnologia ed <em>esperienze digitali.</em></h2>
+      <p>Hai un progetto in mente o vuoi propormi una collaborazione? Scrivimi via email o su LinkedIn.</p>
+      <div class="actions"><a class="link" href="mailto:giorgia.paparazzo@gmail.com">Email</a><a class="link" href="https://www.linkedin.com/in/giorgia-p-49a30a232/">LinkedIn</a><a class="link" href="https://github.com/gpaparaz?tab=repositories">GitHub</a></div>
+      <div class="end">© Giorgia Paparazzo <a href="#inizio">Torna su</a></div>
+    </div></footer>
+    <script>
+      const header = document.querySelector("header");
+      const updateHeader = () => header.classList.toggle("at-top", window.scrollY <= 0);
+      updateHeader();
+      window.addEventListener("scroll", updateHeader, { passive: true });
+    </script>
+  </body>
+</html>
