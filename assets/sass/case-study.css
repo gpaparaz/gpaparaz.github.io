@@ -320,6 +320,11 @@
   margin: 0.4rem 0 0.75rem;
 }
 
+.case-section > .case-link {
+  justify-self: start;
+  width: fit-content;
+}
+
 .case-link {
   display: inline-block;
   position: relative;
