@@ -1,0 +1,219 @@
+.coffeehouse-case .coffeehouse-cover {
+  margin: 2rem 0 0;
+}
+.coffeehouse-case .coffeehouse-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem clamp(2rem, 4vw, 4rem);
+  align-items: flex-start;
+}
+.coffeehouse-case .coffeehouse-facts > div {
+  flex: 0 1 auto;
+  max-width: 100%;
+}
+.coffeehouse-case .coffeehouse-cover img {
+  width: 100%;
+  max-height: 34rem;
+  -o-object-fit: contain;
+     object-fit: contain;
+  background: var(--color-image-background);
+}
+.coffeehouse-case .coffeehouse-cover figcaption {
+  color: var(--color-caption);
+  font-size: 0.82rem;
+  margin-top: 0.55rem;
+}
+.coffeehouse-case .coffee-needs {
+  grid-column: 2;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin: 0;
+}
+.coffeehouse-case .coffee-needs p {
+  margin: 0;
+}
+.coffeehouse-case .coffee-needs strong {
+  display: block;
+  color: var(--color-accent-soft);
+  font: italic 1.2rem/1.2 var(--serif);
+  margin-bottom: 0.35rem;
+}
+.coffeehouse-case .coffee-artifact-grid {
+  grid-column: 2;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(1.25rem, 3vw, 2.5rem);
+  margin-top: 1rem;
+}
+.coffeehouse-case .coffee-artifact-grid figure {
+  min-width: 0;
+  margin: 0;
+}
+.coffeehouse-case .coffee-artifact-grid img {
+  width: 100%;
+  height: auto;
+  max-width: 700px;
+  -o-object-fit: contain;
+     object-fit: contain;
+  background: var(--color-image-matte);
+}
+.coffeehouse-case .coffee-artifact-grid figcaption {
+  color: var(--color-caption);
+  font-size: 0.84rem;
+  line-height: 1.45;
+  margin-top: 0.6rem;
+}
+.coffeehouse-case .coffee-evolution {
+  grid-column: 2;
+  display: grid;
+  grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr);
+  gap: clamp(1.5rem, 4vw, 4rem);
+  align-items: start;
+  margin-top: 1rem;
+}
+.coffeehouse-case .coffee-evolution figure {
+  margin: 0;
+}
+.coffeehouse-case .coffee-evolution img {
+  display: block;
+  width: 100%;
+  height: clamp(340px, 52vw, 560px);
+  -o-object-fit: contain;
+     object-fit: contain;
+  -o-object-position: center top;
+     object-position: center top;
+  background: var(--color-image-matte);
+}
+.coffeehouse-case .coffee-evolution figcaption {
+  color: var(--color-caption);
+  font-size: 0.84rem;
+  line-height: 1.45;
+  margin-top: 0.6rem;
+}
+.coffeehouse-case .coffee-test-cycles {
+  grid-column: 2;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(1.5rem, 4vw, 4rem);
+  margin-top: 0.5rem;
+}
+.coffeehouse-case .coffee-test-cycles h3 {
+  color: var(--color-paper);
+  font: italic clamp(1.3rem, 1.1rem + 0.5vw, 1.7rem)/1.2 var(--serif);
+  margin: 0 0 0.65rem;
+}
+.coffeehouse-case .coffee-test-cycles p {
+  margin: 0;
+}
+.coffeehouse-case .coffee-shop-comparison {
+  grid-column: 2;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1rem, 3vw, 2rem);
+  margin-top: 1rem;
+}
+.coffeehouse-case .coffee-shop-comparison figure {
+  min-width: 0;
+  margin: 0;
+}
+.coffeehouse-case .coffee-shop-comparison img {
+  width: 100%;
+  height: clamp(350px, 50vw, 560px);
+  -o-object-fit: contain;
+     object-fit: contain;
+  background: var(--color-image-background);
+}
+.coffeehouse-case .coffee-shop-comparison figcaption {
+  color: var(--color-caption);
+  font-size: 0.84rem;
+  line-height: 1.45;
+  margin-top: 0.6rem;
+}
+.coffeehouse-case .coffee-causality-note {
+  grid-column: 2;
+  color: var(--color-caption) !important;
+  font-size: 0.84rem;
+  line-height: 1.45;
+  margin: 0.4rem 0 0;
+}
+.coffeehouse-case .coffee-final-screens {
+  grid-column: 2;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1rem, 2.5vw, 2rem);
+  margin-top: 1rem;
+}
+.coffeehouse-case .coffee-final-screens figure {
+  min-width: 0;
+  margin: 0;
+}
+.coffeehouse-case .coffee-final-screens img {
+  width: 100%;
+  height: clamp(340px, 55vw, 550px);
+  -o-object-fit: contain;
+     object-fit: contain;
+  -o-object-position: center top;
+     object-position: center top;
+  background: var(--color-image-background);
+}
+.coffeehouse-case .coffee-final-screens figcaption {
+  color: var(--color-caption);
+  font-size: 0.84rem;
+  line-height: 1.45;
+  margin-top: 0.6rem;
+}
+.coffeehouse-case .coffee-platform-links {
+  grid-column: 2;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(1.25rem, 3vw, 2.5rem);
+  margin-top: 1.5rem;
+}
+.coffeehouse-case .coffee-platform-links h3 {
+  color: var(--color-paper);
+  font: italic 1.3rem/1.2 var(--serif);
+  margin: 0 0 0.45rem;
+}
+.coffeehouse-case .coffee-platform-links p {
+  font-size: 0.92rem;
+  margin: 0 0 0.65rem;
+}
+@media (max-width: 850px) {
+  .coffeehouse-case .coffee-needs {
+    grid-column: 1;
+  }
+  .coffeehouse-case .coffee-evolution,
+  .coffeehouse-case .coffee-artifact-grid,
+  .coffeehouse-case .coffee-shop-comparison,
+  .coffeehouse-case .coffee-final-screens,
+  .coffeehouse-case .coffee-test-cycles,
+  .coffeehouse-case .coffee-platform-links {
+    grid-column: 1;
+  }
+  .coffeehouse-case .coffee-causality-note {
+    grid-column: 1;
+  }
+}
+@media (max-width: 600px) {
+  .coffeehouse-case .coffeehouse-facts {
+    column-gap: 1.5rem;
+    row-gap: 1rem;
+  }
+  .coffeehouse-case .coffee-needs,
+  .coffeehouse-case .coffee-artifact-grid,
+  .coffeehouse-case .coffee-evolution,
+  .coffeehouse-case .coffee-test-cycles,
+  .coffeehouse-case .coffee-shop-comparison,
+  .coffeehouse-case .coffee-final-screens,
+  .coffeehouse-case .coffee-platform-links {
+    grid-template-columns: 1fr;
+  }
+  .coffeehouse-case .coffee-evolution img {
+    height: clamp(340px, 125vw, 500px);
+  }
+  .coffeehouse-case .coffee-shop-comparison img,
+  .coffeehouse-case .coffee-final-screens img {
+    height: clamp(380px, 120vw, 520px);
+  }
+}/*# sourceMappingURL=coffeehouse.css.map */

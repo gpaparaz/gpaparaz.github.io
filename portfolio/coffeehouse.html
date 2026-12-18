@@ -1,144 +1,338 @@
-<!DOCTYPE html>
-
-<html>
+﻿<!doctype html>
+<html lang="it">
   <head>
-    <title>gpaparaz</title>
     <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CoffeeHouse | Case study UX di Giorgia Paparazzo</title>
     <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, user-scalable=no"
+      name="description"
+      content="Case study UX di CoffeeHouse: ricerca, progettazione mobile-first, test di usabilitÃ  e prototipi per l'acquisto e la prenotazione di caffÃ¨."
     />
-    <link rel="icon" type="image/x-icon" href="/images/coffee-raven.png" />
-    <link rel="stylesheet" href="../assets/sass/main.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css"
-    />
-    <noscript>
-      <link rel="stylesheet" href="../assets/sass/noscript.css" />
-    </noscript>
+    <link rel="icon" href="../images/coffee-raven.png" />
+    <link rel="stylesheet" href="../assets/css/home.css" />
+    <link rel="stylesheet" href="../assets/sass/case-study.css" />
+    <link rel="stylesheet" href="../assets/sass/coffeehouse.css" />
   </head>
-
-  <body>
-    <!-- Wrapper -->
-    <div id="wrapper">
-      <!-- Header -->
-      <header id="header-inner" class="alt">
-        <a href="../index.html" class="logo">gpaparaz</a>
-        <nav>
-          <a href="#menu">Menu</a>
-        </nav>
-      </header>
-
-      <!-- Menu -->
-      <nav id="menu">
-        <ul class="links"></ul>
+  <body id="inizio" class="coffeehouse-case">
+    <a class="skip" href="#contenuto">Vai al contenuto</a>
+    <header class="wrap">
+      <a
+        class="brand"
+        href="../index.html"
+        aria-label="Giorgia Paparazzo, homepage"
+        ><img
+          src="../images/coffee-raven-b.png"
+          alt=""
+          width="58"
+          height="58"
+        />gpaparaz</a
+      >
+      <nav aria-label="Principale">
+        <a href="../index.html#progetti">Progetti</a>
+        <a href="../aboutme.html">Chi sono</a>
+        <a href="../index.html#contatti">Contatti</a>
       </nav>
+    </header>
 
-      <!-- Main -->
-      <div id="main">
-        <section class="two two-inner">
-          <div class="inner">
-            <div class="row">
-              <div>
-                <header>
-                  <h2>CoffeeHouse</h2>
-                </header>
-                <span
-                  ><img
-                    class="image right"
-                    src="../images/works/coffeeHouse-dark-fume.png"
-                  />
-                </span>
+    <main id="contenuto">
+      <section class="case-intro wrap" aria-labelledby="project-title">
+        <div class="intro-copy">
+          <p class="context">Google UX Design Professional Certificate</p>
+          <h1 id="project-title">CoffeeHouse</h1>
+          <p class="dek">
+            Dalla ricerca utente alla progettazione di unâ€™esperienza dâ€™acquisto.
+          </p>
+          <p class="summary">
+            Un progetto di UX Design che integra lâ€™acquisto di prodotti da
+            consumare a casa e la prenotazione di bevande da ritirare in negozio
+            in unâ€™unica esperienza digitale.
+          </p>
+        </div>
+        <dl class="facts coffeehouse-facts">
+          <div><dt>Contesto</dt><dd>Google UX Design Professional Certificate</dd></div>
+          <div><dt>Ruolo</dt><dd>UX/UI Designer</dd></div>
+          <div><dt>Progetto</dt><dd>Individuale</dd></div>
+          <div><dt>Piattaforma</dt><dd>Mobile</dd></div>
+          <div><dt>Strumenti</dt><dd>Figma Â· Photoshop Â· Illustrator</dd></div>
+        </dl>
+        <figure class="coffeehouse-cover">
+          <img
+            src="../images/works/coffeehouse-landing.png"
+            width="802"
+            height="451"
+            alt="Composizione originale CoffeeHouse con una schermata dellâ€™app mobile accanto al simbolo del locale"
+            fetchpriority="high"
+          />
+          <figcaption>Concept visivo originale del progetto e della versione mobile.</figcaption>
+        </figure>
+      </section>
 
-                <p>
-                  CoffeeHouse è un progetto di mia invenzione realizzato nel
-                  corso di Google UX Design Professional Certificate.
-                  <br />
-                  Lo scopo del progetto è realizzare l'app mobile di un
-                  e-commerce. In particolare in questa app è possibile sia
-                  acquistare del caffè in polvere o in capsule da farsi
-                  recapitare a casa, sia prenotare un drink che verrà consumato
-                  nel bar più vicino.
-                  <br />
-                  Per andare incontro alle persone con esigenze alimentari è
-                  prevista la possibilità di modificare gli ingredienti di tale
-                  drink. È inoltre possibile modificare il negozio in cui
-                  ritirare o consumare la bevanda, approfittando della
-                  tecnologia che offrono gli smartphone quale ad esempio la
-                  geolocalizzazione.
-                </p>
+      <section
+        class="case-section wrap"
+        id="ricerca"
+        aria-labelledby="research-title"
+      >
+        <h2 id="research-title">Analisi e ricerca</h2>
+        <p class="lead">
+          Lâ€™analisi dei competitor e dei bisogni degli utenti ha portato alla
+          definizione di tre esigenze principali.
+        </p>
+        <div class="coffee-needs">
+          <p><strong>Acquistare</strong>Prodotti da consumare a casa.</p>
+          <p><strong>Personalizzare</strong>Ingredienti e composizione delle bevande.</p>
+          <p><strong>Prenotare</strong>Bevande da ritirare presso il punto vendita.</p>
+        </div>
+        <div class="coffee-artifact-grid">
+          <figure>
+            <img
+              src="../images/case-studies/coffeehouse/persona-anita.jpg"
+              width="1225"
+              height="661"
+              alt="Persona Anita: studentessa di 23 anni, obiettivi e difficoltÃ  legati all'acquisto del caffÃ¨"
+              loading="lazy"
+            />
+            <figcaption>
+              Persona Anita: poco tempo al mattino e desiderio di trovare in
+              anticipo la bevanda preferita.
+            </figcaption>
+          </figure>
+          <figure>
+            <img
+              src="../images/case-studies/coffeehouse/journey-map-sam.jpg"
+              width="1247"
+              height="674"
+              alt="User journey map di Sam per acquistare una miscela, prenotare una bevanda e personalizzarne gli ingredienti"
+              loading="lazy"
+            />
+            <figcaption>
+              User journey map per Sam, con attivitÃ , emozioni e opportunitÃ  di
+              miglioramento.
+            </figcaption>
+          </figure>
+          <figure>
+            <img
+              src="../images/case-studies/coffeehouse/storyboard-coffee-break.jpg"
+              width="960"
+              height="540"
+              alt="Storyboard disegnato a mano che illustra la ricerca e l'ordine di una miscela di caffÃ¨"
+              loading="lazy"
+            />
+            <figcaption>
+              Storyboard: dalla pausa di lavoro alla ricerca e allâ€™ordine di una
+              miscela da casa.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
 
-                <span
-                  ><img
-                    class="image left"
-                    src="../images/works/coffeehouse-home.png"
-                /></span>
-                <p>
-                  Il progetto ha visto la sua evoluzione a partire dalle basi di
-                  UX Research con indagine di user goals, user persona, user
-                  journey, wireframe, ed infine effettivo mockup finale. Il
-                  progetto è stato inoltre testato tramite think aloud da utenti
-                  che rientrano nel target scelto.
-                  <br />
-                  Inizialmente in occasione del corso ho realizzato solo la
-                  parte di app-mobile, successivamente ho espanso l'idea
-                  realizzando anche la parte desktop di questo e-commerce.
-                  <br />
-                </p>
+      <section
+        class="case-section wrap"
+        id="progettazione"
+        aria-labelledby="design-title"
+      >
+        <h2 id="design-title">Progettazione dellâ€™esperienza</h2>
+        <p class="lead">
+          A partire dalle personas e dagli user journey, ho definito i flussi di
+          navigazione e sviluppato wireframe e prototipi interattivi, adottando
+          un approccio mobile-first.
+        </p>
+        <div class="coffee-evolution">
+          <figure>
+            <img
+              src="../images/case-studies/coffeehouse/wireframe-mobile-home.jpg"
+              width="207"
+              height="494"
+              alt="Wireframe mobile della pagina iniziale con area di presentazione e lista prodotti"
+              loading="lazy"
+            />
+            <figcaption>
+              Wireframe mobile: gerarchia della pagina iniziale e dei prodotti.
+            </figcaption>
+          </figure>
+          <figure>
+            <img
+              src="../images/case-studies/coffeehouse/mobile-home-final.jpg"
+              width="378"
+              height="827"
+              alt="Mockup finale mobile della home CoffeeHouse con novitÃ , prodotti e navigazione"
+              loading="lazy"
+            />
+            <figcaption>
+              Mockup mobile finale: presentazione del servizio e accesso ai
+              prodotti.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
 
-                <p>
-                  Tecnologie usate: Figma, Unsplash per la ricerca delle foto,
-                  FreePik per le immagini di mockup, Adobe Photoshop, Adobe
-                  Illustrator.<br />
-                  Alcuni dei testi presenti sono di proprietà del sito di
-                  Sturbucks e Nespresso.<br />
-                  <br />
-                  È possibile visualizzare il prototipo mobile al
-                  <a
-                    target="_blank"
-                    href="https://www.figma.com/proto/AA9cFXvd2ttdZd2GJVb1O9/Coffee-e-commerce?node-id=2%3A6&viewport=-73%2C2633%2C0.41&scaling=scale-down&starting-point-node-id=70%3A1648"
-                    >seguente link</a
-                  >.
+      <section
+        class="case-section wrap"
+        id="validazione"
+        aria-labelledby="validation-title"
+      >
+        <h2 id="validation-title">Validazione e iterazioni</h2>
+        <p class="lead">
+          Due cicli di test di usabilitÃ  con metodologia think aloud hanno
+          permesso di individuare criticitÃ  e orientare le successive iterazioni
+          del prototipo.
+        </p>
+        <div class="coffee-test-cycles">
+          <article>
+            <h3>Primo ciclo</h3>
+            <p>
+              Revisione dellâ€™accesso al menu utente e del flusso di prenotazione
+              delle bevande.
+            </p>
+          </article>
+          <article>
+            <h3>Secondo ciclo</h3>
+            <p>
+              Individuazione delle microinterazioni da completare per migliorare
+              il prototipo.
+            </p>
+          </article>
+        </div>
+        <div class="coffee-shop-comparison">
+          <figure>
+            <img
+              src="../images/case-studies/coffeehouse/shop-selection-before.jpg"
+              width="390"
+              height="844"
+              alt="Selettore del negozio prima dello studio di usabilitÃ , con campi per paese, cittÃ  e indirizzo"
+              loading="lazy"
+            />
+            <figcaption>Selezione del negozio prima dello studio di usabilitÃ .</figcaption>
+          </figure>
+          <figure>
+            <img
+              src="../images/case-studies/coffeehouse/shop-selection-after.jpg"
+              width="390"
+              height="844"
+              alt="Selettore del negozio dopo lo studio di usabilitÃ , con un'opzione di geolocalizzazione oltre ai campi di localitÃ "
+              loading="lazy"
+            />
+            <figcaption>
+              Schermata successiva con opzione di geolocalizzazione.
+            </figcaption>
+          </figure>
+        </div>
+        <p class="coffee-causality-note">
+          Il case study mostra il confronto prima/dopo, ma non specifica quale
+          osservazione abbia determinato lâ€™aggiunta della geolocalizzazione.
+        </p>
+      </section>
 
-                  <br />
-                  È possibile visualizzare il prototipo desktop al
-                  <a
-                    target="_blank"
-                    href="                                    https://www.figma.com/proto/AA9cFXvd2ttdZd2GJVb1O9/Coffee-e-commerce?page-id=211%3A2976&type=design&node-id=211-2977&viewport=-100%2C361%2C0.07&t=EK7j9xEMQsNGmzns-1&scaling=min-zoom&starting-point-node-id=211%3A2977&mode=design
-                                        "
-                    >seguente link</a
-                  >.
-                </p>
-              </div>
-            </div>
-            <div class="row">
-              <p>
-                Di seguito è possibile visualizzare il case study del progetto.
-              </p>
-              <iframe
-                src="../images/works/Case-Study-CoffeHouse.pdf"
-                width="100%"
-                height="800"
-                title="Coffe House Case Study"
-              >
-              </iframe>
-            </div>
+      <section
+        class="case-section wrap"
+        id="design-finale"
+        aria-labelledby="final-title"
+      >
+        <h2 id="final-title">Il design finale</h2>
+        <p class="lead">
+          Un prototipo interattivo che integra acquisto, personalizzazione e
+          prenotazione in unâ€™unica esperienza mobile.
+        </p>
+        <h3 class="coffee-screen-label">Mobile</h3>
+        <div class="coffee-final-screens">
+          <figure>
+            <img
+              src="../images/case-studies/coffeehouse/mobile-home-final.jpg"
+              width="378"
+              height="827"
+              alt="Home mobile CoffeeHouse con prodotti in evidenza e barra di navigazione"
+              loading="lazy"
+            />
+            <figcaption>Home e accesso ai prodotti.</figcaption>
+          </figure>
+          <figure>
+            <img
+              src="../images/case-studies/coffeehouse/mobile-product-detail.jpg"
+              width="390"
+              height="844"
+              alt="Dettaglio di una bevanda con prezzo, quantitÃ , ingredienti e comando per personalizzarla"
+              loading="lazy"
+            />
+            <figcaption>Dettaglio prodotto e personalizzazione.</figcaption>
+          </figure>
+          <figure>
+            <img
+              src="../images/case-studies/coffeehouse/mobile-favorites.jpg"
+              width="390"
+              height="844"
+              alt="Schermata dei preferiti con schede di prodotti e categorie di navigazione"
+              loading="lazy"
+            />
+            <figcaption>Catalogo e prodotti salvati.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section
+        class="case-section wrap"
+        id="approfondimenti"
+        aria-labelledby="resources-title"
+      >
+        <h2 id="resources-title">Approfondimenti</h2>
+        <p>
+          Il case study originale documenta il processo di ricerca, i test di
+          usabilitÃ , i mockup e le considerazioni di accessibilitÃ .
+        </p>
+        <p>
+          <a
+            class="case-link"
+            href="../images/works/Case-Study-CoffeHouse.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Consulta il case study originale (PDF)</a
+          >
+        </p>
+        <div class="coffee-platform-links">
+          <div>
+            <h3>Prototipo mobile</h3>
+            <p>Flussi interattivi originali del progetto.</p>
+            <a
+              class="case-link"
+              href="https://www.figma.com/proto/AA9cFXvd2ttdZd2GJVb1O9/Coffee-e-commerce?node-id=2%3A6&amp;viewport=-73%2C2633%2C0.41&amp;scaling=scale-down&amp;starting-point-node-id=70%3A1648"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Apri il prototipo mobile su Figma</a
+            >
           </div>
-        </section>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contatti">
+      <div class="wrap">
+        <h2>
+          Parliamo di prodotti, tecnologia ed <em>esperienze digitali.</em>
+        </h2>
+        <p>
+          Hai un progetto in mente o vuoi propormi una collaborazione? Scrivimi
+          via email o su LinkedIn.
+        </p>
+        <div class="actions">
+          <a class="link" href="mailto:giorgia.paparazzo@gmail.com">Email</a>
+          <a
+            class="link"
+            href="https://www.linkedin.com/in/giorgia-p-49a30a232/"
+            >LinkedIn</a
+          >
+          <a class="link" href="https://github.com/gpaparaz?tab=repositories"
+            >GitHub</a
+          >
+        </div>
+        <div class="end">
+          Â© Giorgia Paparazzo <a href="#inizio">Torna su</a>
+        </div>
       </div>
-
-      <!-- Footer -->
-      <footer id="footer"></footer>
-    </div>
-
-    <!-- Scripts -->
-    <script src="../assets/js/jquery.min.js"></script>
-    <script src="../assets/js/jquery.scrolly.min.js"></script>
-    <script src="../assets/js/jquery.scrollex.min.js"></script>
-    <script src="../assets/js/browser.min.js"></script>
-    <script src="../assets/js/breakpoints.min.js"></script>
-    <script src="../assets/js/util.js"></script>
-    <script src="../assets/js/main.js"></script>
+    </footer>
+    <script>
+      const header = document.querySelector("header");
+      const updateHeader = () =>
+        header.classList.toggle("at-top", window.scrollY <= 0);
+      updateHeader();
+      window.addEventListener("scroll", updateHeader, { passive: true });
+    </script>
   </body>
 </html>

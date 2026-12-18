@@ -1,0 +1,179 @@
+﻿:root {
+  --color-ink:#080808;
+  --nav-height:88px;
+  scroll-padding-top:calc(var(--nav-height) + 1rem);
+  --color-paper:#faf9f6;
+  --color-wine:#790000;
+  --color-line:#393634;
+  --color-muted:#d5d0ca;
+  --color-accent:#d5b9ab;
+  --color-accent-soft:#e4d8cf;
+  --color-caption:#aaa39c;
+  --color-image-background:#100b09;
+  --color-image-matte:#f7f6f3;
+  --color-image-white:#fff;
+  --color-black:#000;
+  --color-surface:#121110;
+  --color-surface-raised:#1b1918;
+  --color-danger:#de5043;
+  --color-highlight:#64db78;
+  --overlay-hero:rgba(3,3,3,.98);
+  --overlay-hero-mid:rgba(5,3,3,.73);
+  --overlay-dark:rgba(0,0,0,.73);
+  --overlay-medium:rgba(0,0,0,.53);
+  --overlay-soft:rgba(0,0,0,.4);
+  --control-border:rgba(255,255,255,.6);
+  --footer-rule:rgba(255,255,255,.46);
+  --overlay-near-black:rgba(0,0,0,.87);
+  --overlay-black:rgba(0,0,0,.6);
+  --overlay-faint:rgba(0,0,0,.125);
+  --serif: Georgia, "Times New Roman", serif;
+  --gutter:max(6vw, (100vw - 1300px)/2);
+  --space:clamp(3.5rem,6vw,6.5rem);
+}
+* {box-sizing:border-box}
+body {margin:0; background:var(--color-ink); color:var(--color-paper); font:clamp(1rem,.92rem + .22vw,1.125rem)/1.7 Arial,sans-serif}
+.wrap {margin-inline:var(--gutter)}
+img {display:block; width:100%; height:auto}
+a,button {color:inherit; text-decoration:none; font:inherit}
+:focus-visible {outline:3px solid var(--color-paper); outline-offset:4px; box-shadow:0 0 0 6px var(--color-black)}
+.skip {position:absolute; left:1rem; top:-8rem; background:var(--color-black); padding:1rem; z-index:2}
+.skip:focus {top:1rem}
+header,nav,.brand,.actions,.photos,.end,.label,.role {display:flex; align-items:center}
+header,.end {justify-content:space-between}
+header.wrap {
+  position:sticky;
+  top:0;
+  z-index:1;
+  margin-inline:0;
+  padding-inline:var(--gutter);
+  min-height:var(--nav-height);
+  font-size:.95rem;
+  background:var(--color-ink);
+}
+header.at-top {background:transparent}
+@media (prefers-reduced-motion:no-preference) {
+  header {transition:background-color .2s ease}
+}
+.brand {gap:.75rem; font:bold 1.25rem Arial; letter-spacing:-.05em}
+.brand img {width:52px; filter:brightness(0) invert(1)}
+nav {gap:4vw}
+nav a,.end a {padding-block:.75rem}
+h1,h2,h3,.statement,.poster {font:normal clamp(2.15rem,1.55rem + 2.15vw,3.8rem)/1.1 var(--serif); letter-spacing:-.05em; margin:0}
+.hero {position:relative; isolation:isolate; display:grid; align-items:center; min-height:clamp(580px,74svh,820px); padding:4rem 0; background:black}
+picture,picture img,.hero::before {position:absolute; inset:0; height:100%; width:100%; object-fit:cover; z-index:-2}
+.hero picture,.hero::before {
+  top:calc(-1 * var(--nav-height));
+  height:calc(100% + var(--nav-height));
+}
+.hero::after {
+  content:"";
+  position:absolute;
+  inset:calc(-1 * var(--nav-height)) 0 auto;
+  height:calc(2 * var(--nav-height));
+  background:linear-gradient(var(--overlay-dark), var(--overlay-medium) 50%, transparent);
+  pointer-events:none;
+  z-index:-1;
+}
+.hero::before {content:""; z-index:-1; background:linear-gradient(90deg,var(--overlay-hero), var(--overlay-hero-mid) 46%, transparent 88%),linear-gradient(0deg,var(--color-ink),transparent 36%)}
+.role,.label {font:bold .78rem/1.5 Arial; text-transform:uppercase; letter-spacing:.13em; margin:0; gap:1rem}
+h1 {font-size:clamp(4rem,2rem + 5.4vw,7.5rem); line-height:.94; margin:.28em 0; letter-spacing:-.055em}
+h1 em {display:block; font-weight:normal}
+.stories {display:grid; max-width:31rem; margin-top:clamp(2rem,3vw,3rem)}
+.stories strong {display:block; margin-bottom:.55rem; font:bold 1rem/1.4 Arial,sans-serif; letter-spacing:.025em}
+.stories p {grid-area:1/1; margin:0; font:italic clamp(1.45rem,1rem + 1vw,2rem)/1.25 var(--serif); text-wrap:balance}
+.hero [aria-hidden="true"]:is(picture,p) {opacity:0}
+@media (prefers-reduced-motion:no-preference) {
+  .hero picture,.stories p {transition:opacity .28s ease}
+}
+.actions {gap:2rem; flex-wrap:wrap; margin-top:2rem}
+.link {
+  display:inline-block;
+  padding:.55rem 0;
+  font-size:1rem;
+  font-weight:bold;
+  --rest-line:currentColor;
+}
+nav a,.link,.end a {
+  --accent-line:var(--color-highlight);
+  background-image:linear-gradient(var(--accent-line),var(--accent-line)),
+                   linear-gradient(var(--rest-line,transparent),var(--rest-line,transparent));
+  background-position:left calc(50% + .65em);
+  background-repeat:no-repeat;
+  background-size:0% 2px,100% 1px;
+}
+:is(nav a,.link,.end a):is(:hover,:focus-visible) {
+  background-size:100% 2px,100% 1px;
+}
+@media (prefers-reduced-motion:no-preference) {
+  nav a,.link,.end a {transition:background-size .3s cubic-bezier(.22,.7,.3,1)}
+}
+.photos {position:absolute; right:var(--gutter); bottom:clamp(1.5rem,4vw,3.5rem); gap:.75rem}
+.photos[hidden] {display:none}
+.photos button {
+  width:46px; height:46px; padding:0; cursor:pointer;
+  border:1px solid var(--control-border); border-radius:50%;
+  background:var(--overlay-soft); font:1.35rem/1 Arial,sans-serif;
+}
+.photos button:hover {background:var(--color-paper); color:var(--color-ink)}
+.intro,.work article,.beyond {display:grid; gap:6vw; align-items:center}
+.intro {grid-template-columns:1fr 1fr; align-items:start; padding-block:var(--space); border-bottom:1px solid var(--color-line)}
+.intro div p:first-child {margin-top:0}
+.intro div p:last-child {margin-bottom:0}
+.statement {font-size:clamp(1.55rem,1.15rem + 1.15vw,2.35rem); line-height:1.25; letter-spacing:-.035em}
+.intro div p,article p:not(.label),.beyond p,footer p {max-width:65ch; color:var(--color-muted)}
+.work {padding-top:var(--space); --row-space:clamp(2.5rem,4vw,4.5rem)}
+.work h2 {margin-bottom:var(--row-space)}
+.beyond {padding-block:var(--space)}
+.beyond {grid-template-columns:1.15fr 1fr}
+.work article {grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(2rem,5vw,5rem); padding-block:var(--row-space)}
+.work article + article {border-top:1px solid var(--color-line)}
+.work article p:last-child {margin-bottom:0}
+.poster {background:var(--color-wine); aspect-ratio:802/510; align-content:center; padding-left:10%; font-size:clamp(2rem,3.45vw,3.6rem)}
+article .label {color:var(--color-accent); font-size:.72rem}
+h3 {font-size:clamp(2rem,1.35rem + 1.7vw,3.25rem); margin:.32em 0}
+h4 {margin:0; font-size:1.1rem; line-height:1.35}
+.beyond {border-top:1px solid var(--color-line)}
+.diptych {display:flex; align-items:start; gap:4%}
+.diptych button {
+  width:48%; padding:0; border:0; background:none;
+  cursor:pointer; perspective:1000px;
+}
+.diptych button+button {margin-top:15%}
+.diptych span {display:block; position:relative; transform-style:preserve-3d}
+.diptych img {backface-visibility:hidden}
+.diptych img+img {
+  position:absolute; inset:0; height:100%; object-fit:cover;
+  transform:rotateY(180deg);
+}
+.diptych button:first-child img+img {object-position:77% center}
+.diptych button[aria-pressed="true"] span {transform:rotateY(180deg)}
+@media (prefers-reduced-motion:no-preference) {
+  .diptych span {transition:transform .65s ease-in-out}
+}
+footer {background:var(--color-wine); padding-top:var(--space)}
+footer h2 {max-width:19ch}
+footer .wrap p {color:var(--color-paper); margin-top:2rem}
+.end {margin-top:var(--space); padding:1rem 0; border-top:1px solid var(--footer-rule); font-size:.9rem}
+@media(max-width:950px){
+  .intro,.beyond {grid-template-columns:1fr}
+  .intro {gap:1.5rem}
+  .hero::before {background:linear-gradient(90deg,var(--overlay-near-black), var(--overlay-soft)),linear-gradient(0deg,var(--color-ink),transparent 50%)}
+}
+@media(max-width:740px){
+  .work article {grid-template-columns:1fr; gap:1.5rem}
+  .poster {font-size:8vw}
+  :root {--nav-height:72px}
+  header.wrap {font-size:.86rem}
+  .brand {font-size:0; gap:0}
+  .brand img {width:42px}
+  nav {gap:4.5vw}
+  .hero {min-height:clamp(540px,74svh,680px); padding:5rem 0 6.5rem}
+  .hero::before {background:linear-gradient(0deg,var(--color-ink) 0%,var(--overlay-dark) 55%,var(--overlay-black) 76%,var(--overlay-faint) 100%)}
+  .role {font-size:.67rem; letter-spacing:.09em; gap:.55rem}
+  h1 {font-size:clamp(3rem,15.4vw,5rem); margin:.36em 0; line-height:.94}
+  .actions {gap:1.25rem}
+  .link {font-size:.93rem}
+  .intro {padding-top:3rem}
+  .end {font-size:.8rem}
+}

@@ -1,355 +1,331 @@
-<!DOCTYPE html>
-
-<html>
+﻿<!DOCTYPE html>
+<html lang="it">
   <head>
-    <title>gpaparaz</title>
     <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Chi sono | Giorgia Paparazzo</title>
     <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, user-scalable=no"
+      name="description"
+      content="Il percorso di Giorgia Paparazzo tra sviluppo full stack e UX/UI design. Esperienze professionali, analisi funzionale, qualità del software e formazione."
     />
-    <link rel="icon" type="image/x-icon" href="/images/coffee-raven.png" />
-    <link rel="stylesheet" href="assets/sass/main.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css"
-    />
-    <noscript>
-      <link rel="stylesheet" href="assets/sass/noscript.css" />
-    </noscript>
+    <link rel="icon" href="images/coffee-raven.png" />
+    <link rel="stylesheet" href="assets/css/home.css" />
+    <link rel="stylesheet" href="assets/css/about.css" />
   </head>
-
-  <body>
-    <!-- Wrapper -->
-    <div id="wrapper">
-      <!-- Header -->
-      <header id="header-inner" class="alt">
-        <!-- <span><img style="height: 2em;" src="images/coffee-raven.png" alt="" /></span> -->
-        <a href="index.html" class="logo">gpaparaz</a>
-        <nav>
-          <a href="#menu">Menu</a>
-        </nav>
-      </header>
-
-      <!-- Menu -->
-      <nav id="menu">
-        <ul class="links"></ul>
+  <body id="inizio">
+    <a class="skip" href="#contenuto">Vai al contenuto</a>
+    <header class="wrap">
+      <a
+        class="brand"
+        href="index.html"
+        aria-label="Giorgia Paparazzo, homepage"
+        ><img
+          src="images/coffee-raven-b.png"
+          alt=""
+          width="58"
+          height="58"
+        />gpaparaz</a
+      >
+      <nav aria-label="Principale">
+        <a href="index.html#progetti">Progetti</a>
+        <a href="aboutme.html" aria-current="page">Chi sono</a>
+        <a href="#contatti">Contatti</a>
       </nav>
+    </header>
+    <main class="wrap" id="contenuto">
+      <section class="profile" id="profilo" aria-labelledby="titolo">
+        <h1 id="titolo">Chi sono</h1>
+        <p class="opening">
+          Lavoro nello sviluppo software dal 2021, con esperienza in
+          applicazioni enterprise, web e mobile. Il mio profilo integra
+          competenze di ingegneria del software, UX Design e analisi funzionale,
+          con un particolare interesse per la progettazione e l'evoluzione dei
+          prodotti digitali.
+        </p>
+      </section>
 
-      <!-- Main -->
-      <div id="main">
-        <section id="#two">
-          <div class="inner">
-            <header>
-              <h2>About me</h2>
-            </header>
-            <p>
-              Il mio percorso accademico è cominciato con la laurea triennale in
-              Informatica, durante la quale in parallelo ho coltivato la
-              passione per la grafica. <br />
-              Dopo la triennale ho deciso di ampliare le mie competenze con un
-              ambito complementare, scegliendo la laurea magistrale in Teoria e
-              Tecnologia della Comunicazione: un percorso che unisce
-              informatica, comunicazione e psicologia, offrendo una formazione
-              tecnica e umanistica che mi ha permesso di approfondire la User
-              Experience e come le persone interagiscono con la tecnologia.
-            </p>
-            <p class="m-0 p-0">In breve:</p>
-            <ul>
-              <li>
-                Javascript, Typescript, Vue, Angular, React, CSS, SASS, HTML,
-                Bootstrap, JSF, Flutter
-              </li>
-              <li>Java, SQL</li>
-              <li>
-                Suite Adobe (Illustrator, Photoshop, Lightroom, XD), Figma,
-                Wordpress, Elementor
-              </li>
-              <li>Git, Intellij, Eclipse, Office</li>
-            </ul>
-
-            <!--             <div>
-              <p>
-                Se hai bisogno di una copia del mio curriculum puoi trovarla
-                qui:
-              </p>
-              <a
-                class="button"
-                href="/images/works/Giorgia_Paparazzo_CV.pdf"
-                download="Giorgia_Paparazzo_CV"
-                ><i class="bi bi-cloud-arrow-down"></i> Download CV</a
-              >
-            </div> -->
-          </div>
-        </section>
-        <!-- About me -->
-        <section id="contact">
-          <div class="inner">
-            <section>
-              <h3>Esperienze lavorative</h3>
-              <ul>
-                <li>
-                  <div>
-                    <h4>
-                      UX-UI Designer & Software Developer presso CardTrader
-                    </h4>
-                    <h5><em>Febbraio 2024 - oggi</em></h5>
-                    <p>
-                      Design e sviluppo di nuove funzionalità per un gestionale
-                      di carte da gioco. <br />
-                      Nell'ambito del design mi sono occupata ristrutturare
-                      interfacce esistenti, realizzare mockup e wireframe di
-                      nuove funzionalità. <br />
-                      Nell'ambito sviluppo ho implementato le funzionalità
-                      richieste utilizzando come tecnologie React in Typescript,
-                      Node in Typescript, Ruby on Rails con Minitest e Capybara
-                      per i system test. <br />
-                    </p>
-                  </div>
-                </li>
-
-                <li>
-                  <div>
-                    <h4>UX Designer & Front-end Developer presso Joyflo</h4>
-                    <h5><em>Dicembre 2022 - Dicembre 2023</em></h5>
-                    <p>
-                      Design e sviluppo di funzionalità per un’applicazione
-                      cross-platform mobile e web nell’ambito della
-                      ortofloricolutra. Nell'ambito del design mi sono occupata
-                      di realizzare wireframe ad alta fedeltà e mockup delle
-                      nuove funzionalità. Successivamente le ho implementate
-                      tramite Vue.js e Flutter. Mi sono occupata inoltre di
-                      realizzare landing page e blog tramite Wordpress.<br />
-                      Tecnologie utilizzate: Vue.js, Flutter, Figma, Wordpress
-                    </p>
-                  </div>
-                </li>
-                <li>
-                  <div>
-                    <h4>
-                      UX-UI Designer & Frontend developer presso Psycodrummers
-                    </h4>
-                    <h5><em>2023</em></h5>
-                    <p>
-                      Realizzazione del sito web ufficiale del gruppo musicale
-                      Psycodrummers, un progetto performativo che unisce
-                      percussioni industriali, world music e contaminazioni
-                      elettroniche. <br />
-
-                      Mi sono occupata della progettazione dell’interfaccia e
-                      dello sviluppo del sito tramite WordPress ed Elementor,
-                      con l’obiettivo di creare un’esperienza visiva coerente
-                      con l’identità energica e contemporanea della band.
-                    </p>
-                  </div>
-                </li>
-                <li>
-                  <div>
-                    <h4>
-                      Software Developer & UX/UI Designer presso Ifin Sistem
-                      S.r.l.
-                    </h4>
-                    <h5><em>Luglio 2021 - Novembre 2022</em></h5>
-                    <p>
-                      Design e sviluppo di web application di tipo
-                      amministrativo, fintech e blockchain nel ruolo di front
-                      end developer. Nei vari software mi sono occupata di
-                      sviluppare nuove pagine e funzionalità adottando un
-                      approccio di tipo TDD, ristrutturare l’interfaccia di
-                      software esistenti seguendo i principi di Web Design,
-                      presentare demo del prodotto, realizzare wireframe e
-                      mockup di nuovi software. Ho inoltre avuto esperienza come
-                      software tester realizando test di unità. <br />
-                      Tecnologie utilizzate: Java, JSF, PostgreSQL, SASS,
-                      PrimeFaces, Spring, servizi REST, Figma
-                    </p>
-
-                    <h5>Front-end Developer presso Ifin Sistemi S.r.l.</h5>
-                    <h5><em>Luglio 2021 - Agosto 2021</em></h5>
-                    <p>
-                      Stage universitario: Studio di UX-UI, JSF 2.0, Java 11,
-                      Google APIs, PrimeFaces 8, realizzazione di wireframe con
-                      Figma
-                    </p>
-                  </div>
-                </li>
-
-                <li>
-                  <div>
-                    <h4>Web Designer per P.M. Serramenti</h4>
-                    <h5><em>2021</em></h5>
-                    <p>
-                      Realizzazione del mock-up di un sito web vetrina con Adobe
-                      XD e implementazione tramite Wordpress
-                    </p>
-                  </div>
-                </li>
-                <!-- <li>
-                   <div>
-                    <h4>Grafica pubblicitaria freelance</h4>
-                    <h5><em>2019</em></h5>
-                    <p>
-                      Realizzazione di locandine pubblicitarie relative ad
-                      eventi e feste. <br />
-                      Lavori visualizzabili al seguente
-                      <a
-                        href="https://drive.google.com/drive/folders/1-0hgmPNEMAS-YkLPmDinTcMJS94L-QhD"
-                        >link</a
-                      >.
-                    </p>
-                  </div> 
-                </li>-->
-                <li>
-                  <div>
-                    <h4>
-                      Social Media Manager della pagina Facebook Bitlis Padova
-                    </h4>
-                    <h5><em>2018-2022</em></h5>
-                    <p>
-                      Raccolta materiale fotografico, correzione degli effetti
-                      di luce e di risoluzione, marketing e promozione
-                      nell’ambito dell’alto di gamma, interfaccia con la
-                      clientela social e gestione della parte media degli eventi
-                    </p>
-                  </div>
-                </li>
-              </ul>
-            </section>
-            <section>
-              <h3>Formazione</h3>
-              <ul>
-                <li>
-                  <div>
-                    <h4>
-                      Laurea Magistrale in Teoria e Tecnologia della
-                      Comunicazione <br />Università degli Studi di Milano
-                      Bicocca
-                    </h4>
-                    <h5><em>2024</em> - Voto: 100/110</h5>
-                    <p>
-                      Specializzazione in UX-UI. <br />
-                      Competenze acquisite: <br />
-                      user research: sondaggi, interviste, user personas,
-                      analisi competitors <br />
-                      wireframe, mockup e prototipazione <br />
-                      test di usabilità <br />
-                      sviluppo di siti web in React
-                    </p>
-                  </div>
-                </li>
-                <li>
-                  <div>
-                    <h4>
-                      Laurea Triennale in Informatica <br />Università degli
-                      Studi di Padova
-                    </h4>
-                    <h5><em>2021</em></h5>
-                    <p>
-                      Corso di laurea a forte impronta matematico - informatica.
-                      Il corso ha previsto diversi progetti ad esempio Basi di
-                      Dati, Tecnologie Web, Programmazione ad Oggetti,
-                      Ingegneria del Software. In questi progetti ho potuto
-                      apprendere rispettivamente i concetti di database
-                      relazionali, principi di Web Design, usabilità,
-                      accessibilità, approccio mobile first, pattern MVC. <br />
-                      Esame specializzante in
-                      <strong>Web Information Management</strong>,
-                      specializzazione in Web Design e SEO.
-                    </p>
-                  </div>
-                </li>
-                <li>
-                  <div>
-                    <h4>
-                      Diploma di Ragioniere perito commerciale <br />ITCS P.F.
-                      CALVI, Padova
-                    </h4>
-                    <h5><em>2014</em></h5>
-                    <p>
-                      Redazione di bilancio aziendale, budget aziendali,
-                      contabilità; Analisi di bilancio aziendali e fabbisogno
-                      finanziario<br />
-                      2013 - Corso intensivo di lingua tedesca per il livello A1
-                    </p>
-                  </div>
-                </li>
-              </ul>
-              <br />
-              <h3>Certificazioni e corsi</h3>
-              <ul>
-                <li>
-                  <div>
-                    <h4>Google UX Design Certificate</h4>
-                    <h5><em>2022</em></h5>
-                    <p>
-                      Corso professionalizzante volto a preparare lo studente
-                      nei vari aspetti della User Research.<br />
-                      Competenze acquisite: <br />
-                      interviste, analisi competitors, user journey map, user
-                      flow, user story, storyboard, design thinking, empathy
-                      map, wireframe e mockup. <br />
-                      <a
-                        target="_blank"
-                        href="https://coursera.org/share/5e212e661de9676d70521a342b0cb76e"
-                        >Link</a
-                      >
-                      al certificato
-                    </p>
-                  </div>
-                </li>
-              </ul>
-            </section>
-          </div>
-        </section>
-
-        <section id="one">
-          <div class="inner">
-            <header>
-              <h2>Contact</h2>
-            </header>
-            <div>
-              <p>
-                C'è qualcosa che posso fare per te e vuoi fare due chiacchiere?
-                Contattami via mail o ai link social, sarò felice di aiutarti!
-              </p>
-            </div>
-            <div class="row icons aln-center">
+      <div class="resume">
+        <nav class="contents" aria-label="Indice del profilo">
+          <a href="#profilo">Profilo</a>
+          <a href="#competenze">Competenze</a>
+          <a href="#esperienze">Esperienze</a>
+          <a href="#strumenti">Tecnologie e strumenti</a>
+          <a href="#formazione">Formazione</a>
+          <a href="#curriculum">Curriculum</a>
+        </nav>
+        <div class="sections">
+          <section id="competenze">
+            <h2>Competenze professionali</h2>
+            <dl class="skills">
               <div>
-                <a
-                  href="https://github.com/gpaparaz?tab=repositories"
-                  target="_blank"
-                  class="icon bi bi-github"
-                  ><span class="label">Github</span></a
-                >
-                <a
-                  href="https://www.linkedin.com/in/giorgia-p-49a30a232/"
-                  target="_blank"
-                  class="icon bi bi-linkedin"
-                  ><span class="label">Linkedin</span></a
-                >
-                <a
-                  href="mailto:giorgia.paparazzo@gmail.com"
-                  target="_blank"
-                  class="icon bi bi-envelope-fill"
-                  ><span class="label">Instagram</span></a
-                >
+                <dt>Analisi e prodotto</dt>
+                <dd>
+                  Analisi delle esigenze di business, definizione dei requisiti
+                  funzionali e modellazione dei flussi. Valutazione delle
+                  soluzioni in relazione alle esigenze degli utenti e ai vincoli
+                  tecnici.
+                </dd>
               </div>
-            </div>
-          </div>
-        </section>
+              <div>
+                <dt>UX Research &amp; Design</dt>
+                <dd>
+                  Analisi dei competitor, interviste, personas, user journey,
+                  progettazione delle interfacce e validazione attraverso test
+                  di usabilità.
+                </dd>
+              </div>
+              <div>
+                <dt>Software Engineering</dt>
+                <dd>
+                  Progettazione e sviluppo di applicazioni web full stack e
+                  mobile. Integrazione tra sistemi e contributo alle decisioni
+                  architetturali, con attenzione alla modularità, alla
+                  manutenibilità e all'evoluzione del software.
+                </dd>
+              </div>
+              <div>
+                <dt>Software Quality</dt>
+                <dd>
+                  Spiccata capacità di individuare anomalie, anticipare
+                  criticità e prevedere gli effetti collaterali delle modifiche
+                  al software. Particolare attenzione ai casi limite, alla
+                  prevenzione delle regressioni e alla progettazione di test.
+                </dd>
+              </div>
+              <div>
+                <dt>Collaborazione e comunicazione</dt>
+                <dd>
+                  Confronto interdisciplinare, valutazione delle alternative e
+                  redazione di documentazione tecnica e funzionale per team di
+                  sviluppo, stakeholder e customer support.
+                </dd>
+              </div>
+            </dl>
+          </section>
+
+          <section id="esperienze">
+            <h2>Esperienze professionali</h2>
+            <ol class="timeline">
+              <li>
+                <p class="period">
+                  <time datetime="2024-02">Febbraio 2024</time> – oggi
+                </p>
+                <div>
+                  <h3>CardTrader</h3>
+                  <p class="position">Full Stack Developer &amp; UX Designer</p>
+                  <p>
+                    Mi occupo della progettazione, dello sviluppo e
+                    dell'evoluzione di un'applicazione web gestionale dedicata
+                    alla compravendita e alla gestione di carte da gioco
+                    collezionabili (TCG), intervenendo in diverse fasi del ciclo
+                    di vita del software. Le mie attività comprendono l'analisi
+                    funzionale, la definizione dei requisiti e delle regole di
+                    business, la progettazione di nuove funzionalità, il
+                    contributo alle decisioni architetturali, lo sviluppo full
+                    stack, il debugging, il software testing e la redazione di
+                    documentazione tecnica e funzionale. Mi occupo inoltre della
+                    progettazione grafica di materiali promozionali per eventi
+                    fieristici.
+                  </p>
+                  <p>
+                    <strong>Tecnologie:</strong> React, TypeScript, Ruby on
+                    Rails, Node.js, Minitest, Capybara e Figma.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <p class="period">
+                  <time datetime="2022-12">Dicembre 2022</time> –
+                  <time datetime="2023-12">Dicembre 2023</time>
+                </p>
+                <div>
+                  <h3>Joyflo</h3>
+                  <p class="position">UX Designer &amp; Front-end Developer</p>
+                  <p>
+                    Progettazione e sviluppo di un'applicazione multipiattaforma
+                    (web e mobile) per il settore dell'ortofloricoltura, dalla
+                    progettazione delle interfacce in Figma all'implementazione
+                    in Vue.js e Flutter. Realizzazione di landing page e blog in
+                    WordPress.
+                  </p>
+                </div>
+              </li>
+
+              <li>
+                <p class="period">
+                  <time datetime="2021-07">Luglio 2021</time> –
+                  <time datetime="2022-11">Novembre 2022</time>
+                </p>
+                <div>
+                  <h3>Ifin Sistemi S.r.l.</h3>
+                  <p class="position">
+                    Software Developer &amp; UX/UI Designer
+                  </p>
+                  <p>
+                    Progettazione e sviluppo di applicazioni enterprise in
+                    ambito amministrativo, fintech e blockchain. Riprogettazione
+                    di interfacce esistenti, realizzazione di mockup per nuovi
+                    prodotti, sviluppo Java e software testing.
+                  </p>
+                  <h4>Stage universitario · Front-end Developer</h4>
+                  <p>
+                    Tra luglio e agosto 2021, durante lo stage nella stessa
+                    azienda, ho realizzato wireframe in Figma e studiato Java
+                    11, JSF 2.0, PrimeFaces 8 e le API di Google.
+                  </p>
+                </div>
+              </li>
+
+              <li>
+                <p class="period">2018 – 2022</p>
+                <div>
+                  <h3>Bitlis Padova</h3>
+                  <p class="position">Social Media Manager · Pagina Facebook</p>
+                  <p>
+                    Ho curato le fotografie e i contenuti promozionali per la
+                    pagina Facebook, seguito la comunicazione degli eventi e
+                    gestito il dialogo con la clientela sui social.
+                  </p>
+                </div>
+              </li>
+            </ol>
+          </section>
+
+          <section id="strumenti">
+            <h2>Tecnologie e strumenti</h2>
+            <dl class="tools">
+              <div>
+                <dt>Frontend</dt>
+                <dd>
+                  React, Vue.js, Angular, JavaScript, TypeScript, HTML, CSS,
+                  SCSS, Bootstrap, JSF, PrimeFaces
+                </dd>
+              </div>
+              <div>
+                <dt>Backend</dt>
+                <dd>Node.js, Java, Spring, Ruby on Rails, REST API</dd>
+              </div>
+              <div>
+                <dt>Database</dt>
+                <dd>PostgreSQL, MongoDB, SQL</dd>
+              </div>
+              <div>
+                <dt>Mobile</dt>
+                <dd>Flutter, React Native</dd>
+              </div>
+              <div>
+                <dt>Software Testing</dt>
+                <dd>Minitest, Capybara, Jest, Unit Testing</dd>
+              </div>
+              <div>
+                <dt>UX/UI &amp; Graphic Design</dt>
+                <dd>Figma, Adobe XD, Photoshop, Illustrator</dd>
+              </div>
+              <div>
+                <dt>CMS</dt>
+                <dd>WordPress, Elementor</dd>
+              </div>
+              <div>
+                <dt>Strumenti di sviluppo</dt>
+                <dd>Git, IntelliJ IDEA, Eclipse, phpMyAdmin</dd>
+              </div>
+            </dl>
+          </section>
+
+          <section id="formazione">
+            <h2>Formazione</h2>
+            <ol class="education">
+              <li>
+                <p class="period">
+                  2024 · Università degli Studi di Milano-Bicocca
+                </p>
+                <h3>
+                  Laurea magistrale in Teoria e Tecnologia della Comunicazione
+                </h3>
+                <small class="period">Voto di laurea: 100/110</small>
+                <p>
+                  Ho approfondito l’interazione tra persone e tecnologia
+                  attraverso ricerca UX, prototipazione e test di usabilità. La
+                  tesi su Epimetheus ha unito progettazione dell’esperienza e
+                  reingegnerizzazione di un’applicazione di supporto alle
+                  decisioni mediche.
+                </p>
+              </li>
+              <li>
+                <p class="period">2022 · Google</p>
+                <h3>Google UX Design Professional Certificate</h3>
+                <p>
+                  Ho approfondito le tecniche di intervista, la scrittura di
+                  user story e la creazione di storyboard e prototipi. Con
+                  CoffeeHouse ho messo alla prova i flussi del prototipo mobile
+                  in sessioni di think aloud.
+                </p>
+                <a
+                  class="link"
+                  href="https://coursera.org/share/5e212e661de9676d70521a342b0cb76e"
+                  >Vedi il certificato su Coursera</a
+                >
+              </li>
+              <li>
+                <p class="period">2021 · Università degli Studi di Padova</p>
+                <h3>Laurea triennale in Informatica</h3>
+                <p>
+                  Programmazione a oggetti, basi di dati relazionali, ingegneria
+                  del software e tecnologie web. Nell’esame di Web Information
+                  Management ho approfondito web design e SEO, accanto ai
+                  progetti su usabilità, accessibilità e progettazione mobile
+                  first.
+                </p>
+              </li>
+              <li>
+                <p class="period">2014 · ITCS P. F. Calvi, Padova</p>
+                <h3>Diploma di ragioniere perito commerciale</h3>
+                <p>
+                  Contabilità, redazione e analisi di bilancio, budget e
+                  fabbisogno finanziario.
+                </p>
+              </li>
+            </ol>
+            <p class="languages">
+              <strong>Lingue</strong> · Italiano, inglese e francese. Nel 2013
+              ho frequentato un corso intensivo di tedesco di livello A1.
+            </p>
+          </section>
+
+          <section id="curriculum">
+            <h2>Curriculum</h2>
+            <a
+              class="link"
+              href="images/works/Giorgia_Paparazzo_CV.pdf"
+              download="Giorgia_Paparazzo_CV.pdf"
+              >Scarica il curriculum in PDF</a
+            >
+          </section>
+        </div>
       </div>
-
-      <!-- Footer -->
-      <footer id="footer"></footer>
-    </div>
-
-    <!-- Scripts -->
-    <script src="assets/js/jquery.min.js"></script>
-    <script src="assets/js/jquery.scrolly.min.js"></script>
-    <script src="assets/js/jquery.scrollex.min.js"></script>
-    <script src="assets/js/browser.min.js"></script>
-    <script src="assets/js/breakpoints.min.js"></script>
-    <script src="assets/js/util.js"></script>
-    <script src="assets/js/main.js"></script>
+    </main>
+    <footer id="contatti">
+      <div class="wrap">
+        <h2>Parliamo di prodotti, tecnologia ed esperienze digitali.</h2>
+        <p>
+          Hai un progetto in mente o vuoi propormi una collaborazione? Scrivimi
+          via email o su LinkedIn.
+        </p>
+        <div class="actions">
+          <a class="link" href="mailto:giorgia.paparazzo@gmail.com">Email</a>
+          <a
+            class="link"
+            href="https://www.linkedin.com/in/giorgia-p-49a30a232/"
+            >LinkedIn</a
+          >
+          <a class="link" href="https://github.com/gpaparaz?tab=repositories"
+            >GitHub</a
+          >
+        </div>
+        <div class="end">
+          © Giorgia Paparazzo <a href="#inizio">Torna su</a>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>

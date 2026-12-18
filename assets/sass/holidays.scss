@@ -1,0 +1,92 @@
+﻿.holidays-case {
+  .holidays-facts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.15rem clamp(1.5rem, 3.2vw, 3.25rem);
+    align-items: flex-start;
+
+    > div { flex: 0 1 auto; max-width: 20rem; }
+  }
+
+  .holidays-hero-screens {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(0.8rem, 2.2vw, 2rem);
+    margin-top: 1.2rem;
+    align-items: start;
+
+    figure { min-width: 0; margin: 0; }
+    img { display: block; width: 100%; height: clamp(300px, 42vw, 490px); object-fit: contain; object-position: center top; background: var(--color-image-background); }
+    figcaption { color: var(--color-caption); font-size: 0.82rem; margin-top: 0.55rem; }
+  }
+
+  .holidays-demo-note { grid-column: 1 / -1; color: var(--color-caption); font-size: 0.8rem; margin: -0.5rem 0 0; }
+
+  .holidays-origin, .holidays-need, .holidays-decision, .holidays-development, .holidays-quality { grid-column: 2; min-width: 0; }
+
+  .holidays-origin blockquote {
+    color: var(--color-accent-soft);
+    font: italic clamp(1.55rem, 2.3vw, 2.25rem) / 1.3 var(--serif);
+    margin: 0 0 1.2rem;
+    max-width: 30ch;
+  }
+
+  .holidays-need, .holidays-decision, .holidays-development, .holidays-quality > div:last-child { display: grid; gap: 0.8rem; align-content: start; }
+  .holidays-need p, .holidays-decision p, .holidays-development p, .holidays-quality p { margin: 0; }
+
+  .holidays-balance-views {
+    grid-column: 2;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: start;
+    gap: clamp(0.9rem, 2vw, 1.8rem);
+    margin-top: 0.5rem;
+
+    figure { min-width: 0; margin: 0; }
+    img { display: block; width: 100%; height: clamp(340px, 38vw, 470px); object-fit: contain; object-position: center top; background: var(--color-image-background); }
+    figcaption { display: grid; gap: 0.4rem; margin-top: 0.65rem; }
+    figcaption strong { color: var(--color-paper); font: italic 1.3rem / 1.2 var(--serif); }
+    figcaption span { color: var(--color-muted); font-size: 0.88rem; line-height: 1.45; }
+  }
+
+  .case-section > .source-note { grid-column: 2; }
+
+  .holidays-feature-list {
+    grid-column: 2;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.2rem clamp(1.2rem, 2.6vw, 2.4rem);
+    margin-top: 1.35rem;
+
+    article { min-width: 0; }
+    h3 { color: var(--color-paper); font: italic 1.25rem / 1.2 var(--serif); margin: 0 0 0.4rem; }
+    p { font-size: 0.9rem; line-height: 1.5; margin: 0; }
+  }
+
+  .holidays-decision figure { margin: 0.5rem 0 0; }
+  .holidays-decision img { display: block; width: min(100%, 390px); height: clamp(340px, 38vw, 470px); object-fit: contain; object-position: left top; background: var(--color-image-background); }
+  .holidays-decision figcaption { color: var(--color-caption); font-size: 0.82rem; margin-top: 0.55rem; }
+
+  .holidays-development dl { display: flex; flex-wrap: wrap; gap: 0.8rem 2rem; margin: 0.5rem 0 0; }
+  .holidays-development dl > div { flex: 0 1 auto; max-width: 18rem; }
+  .holidays-development dt { color: var(--color-accent); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; }
+  .holidays-development dd { color: var(--color-paper); font-size: 0.9rem; margin: 0.25rem 0 0; }
+
+  .holidays-quality { grid-template-columns: minmax(9rem, 0.7fr) minmax(0, 1.3fr); gap: clamp(1rem, 3vw, 2.5rem); }
+  .holidays-test-result { display: grid; grid-template-columns: auto 1fr; align-items: baseline; column-gap: 0.8rem; row-gap: 0.1rem; }
+  .holidays-test-result strong { color: var(--color-accent-soft); font: normal clamp(2.2rem, 4vw, 3.8rem) / 1 var(--serif); }
+  .holidays-test-result span { color: var(--color-muted); font-size: 0.88rem; }
+
+  @media (max-width: 850px) {
+    .holidays-origin, .holidays-need, .holidays-decision, .holidays-development, .holidays-quality, .holidays-balance-views, .holidays-feature-list, .case-section > .source-note { grid-column: 1; }
+  }
+
+  @media (max-width: 600px) {
+    .holidays-facts { column-gap: 1.4rem; row-gap: 0.9rem; }
+    .holidays-hero-screens, .holidays-balance-views, .holidays-feature-list { grid-template-columns: 1fr; }
+    .holidays-hero-screens img, .holidays-balance-views img { height: min(125vw, 500px); }
+    .holidays-demo-note { margin-top: 0; }
+    .holidays-quality { grid-template-columns: 1fr; }
+    .holidays-test-result { max-width: 18rem; }
+  }
+}
