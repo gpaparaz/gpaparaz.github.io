@@ -1,4 +1,4 @@
-/* Tipografia, navigazione e colori di base sono condivisi con la homepage. */
+﻿
 header nav [aria-current="page"] {background-size:100% 2px,100% 1px}
 main {
   --column: 12.5rem;

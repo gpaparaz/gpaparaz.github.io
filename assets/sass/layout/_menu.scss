@@ -1,10 +1,10 @@
-///
+﻿///
 /// Forty by HTML5 UP
 /// html5up.net | @ajlkn
 /// Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 ///
 
-/* Menu */
+
 
 	#menu {
 		@include vendor('transition', (
@@ -76,10 +76,6 @@
 						text-transform: uppercase;
 					}
 
-					> .button {
-						display: block;
-						margin: 0.5em 0 0 0;
-					}
 
 					&:first-child {
 						> a:not(.button) {
@@ -136,12 +132,6 @@
 					opacity: 1;
 				}
 			}
-		}
-	}
-
-	body.is-ie {
-		#menu {
-			background: transparentize(_palette(bg-alt), 0.025);
 		}
 	}
 
